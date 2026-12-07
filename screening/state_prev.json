@@ -5,12 +5,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 79100,
+    "close": 77500,
     "series": null,
-    "ma4": 80750.0,
-    "ma13": 78476.9,
-    "ma26": 77342.3,
-    "ma52": 89136.5,
+    "ma4": 80350.0,
+    "ma13": 78353.8,
+    "ma26": 77280.8,
+    "ma52": 89105.8,
     "aligned": false,
     "since": "20241111",
     "cycle_weeks": null,
@@ -18,9 +18,9 @@
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": true,
-    "off_peak_pct": -42.2,
-    "off_high_pct": -32.7,
-    "val13_eok": 924.1
+    "off_peak_pct": -43.4,
+    "off_high_pct": -34.0,
+    "val13_eok": 936.0
    },
    "delta": {
     "prev_yoy": 90.2,
@@ -37,12 +37,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 1332000,
+    "close": 1268000,
     "series": null,
-    "ma4": 1192750.0,
-    "ma13": 1455615.4,
-    "ma26": 1712730.8,
-    "ma52": 1403480.8,
+    "ma4": 1176750.0,
+    "ma13": 1450692.3,
+    "ma26": 1710269.2,
+    "ma52": 1402250.0,
     "aligned": false,
     "since": "20260720",
     "cycle_weeks": null,
@@ -50,9 +50,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -51.8,
-    "off_high_pct": -55.4,
-    "val13_eok": 242994.7
+    "off_peak_pct": -54.1,
+    "off_high_pct": -57.5,
+    "val13_eok": 248863.6
    },
    "delta": {
     "prev_yoy": 101.2,
@@ -69,12 +69,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 1261000,
+    "close": 1254000,
     "series": null,
-    "ma4": 1251750.0,
-    "ma13": 1230384.6,
-    "ma26": 1226846.2,
-    "ma52": 1227211.5,
+    "ma4": 1250000.0,
+    "ma13": 1229846.2,
+    "ma26": 1226576.9,
+    "ma52": 1227076.9,
     "aligned": false,
     "since": "20260928",
     "cycle_weeks": null,
@@ -82,9 +82,9 @@
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": true,
-    "off_peak_pct": -3.2,
-    "off_high_pct": -19.0,
-    "val13_eok": 2621.6
+    "off_peak_pct": -3.8,
+    "off_high_pct": -19.5,
+    "val13_eok": 2657.8
    },
    "delta": {
     "prev_yoy": 52.1,
@@ -134,12 +134,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 200000,
+    "close": 190900,
     "series": null,
-    "ma4": 192050.0,
-    "ma13": 227453.8,
-    "ma26": 255150.0,
-    "ma52": 225346.2,
+    "ma4": 189775.0,
+    "ma13": 226753.8,
+    "ma26": 254800.0,
+    "ma52": 225171.2,
     "aligned": false,
     "since": "20260720",
     "cycle_weeks": null,
@@ -147,9 +147,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -43.5,
-    "off_high_pct": -46.6,
-    "val13_eok": 188089.5
+    "off_peak_pct": -46.1,
+    "off_high_pct": -49.0,
+    "val13_eok": 192085.9
    },
    "delta": {
     "prev_yoy": 33.2,
@@ -166,12 +166,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 165000,
+    "close": 158500,
     "series": null,
-    "ma4": 156200.0,
-    "ma13": 176053.8,
-    "ma26": 185834.6,
-    "ma52": 160696.2,
+    "ma4": 154575.0,
+    "ma13": 175553.8,
+    "ma26": 185584.6,
+    "ma52": 160571.2,
     "aligned": false,
     "since": "20261012",
     "cycle_weeks": null,
@@ -179,9 +179,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -25.0,
-    "off_high_pct": -32.2,
-    "val13_eok": 32636.4
+    "off_peak_pct": -28.0,
+    "off_high_pct": -34.9,
+    "val13_eok": 33441.4
    },
    "delta": null,
    "watch_note": null,
@@ -204,12 +204,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 85400,
+    "close": 78100,
     "series": null,
-    "ma4": 77975.0,
-    "ma13": 94138.5,
-    "ma26": 97600.0,
-    "ma52": 109488.5,
+    "ma4": 76150.0,
+    "ma13": 93576.9,
+    "ma26": 97319.2,
+    "ma52": 109348.1,
     "aligned": false,
     "since": "20260608",
     "cycle_weeks": null,
@@ -217,9 +217,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -33.9,
-    "off_high_pct": -48.1,
-    "val13_eok": 3880.8
+    "off_peak_pct": -39.6,
+    "off_high_pct": -52.5,
+    "val13_eok": 3947.1
    },
    "delta": {
     "prev_yoy": 100.9,
@@ -236,12 +236,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 1069000,
+    "close": 981000,
     "series": null,
-    "ma4": 879750.0,
-    "ma13": 1178230.8,
-    "ma26": 1368692.3,
-    "ma52": 987250.0,
+    "ma4": 857750.0,
+    "ma13": 1171461.5,
+    "ma26": 1365307.7,
+    "ma52": 985557.7,
     "aligned": false,
     "since": "20261006",
     "cycle_weeks": null,
@@ -249,9 +249,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -32.4,
-    "off_high_pct": -55.8,
-    "val13_eok": 40873.2
+    "off_peak_pct": -38.0,
+    "off_high_pct": -59.4,
+    "val13_eok": 42107.3
    },
    "delta": {
     "prev_yoy": 24.3,
@@ -281,12 +281,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 254000,
+    "close": 243500,
     "series": null,
-    "ma4": 236125.0,
-    "ma13": 275538.5,
-    "ma26": 322730.8,
-    "ma52": 371048.1,
+    "ma4": 233500.0,
+    "ma13": 274730.8,
+    "ma26": 322326.9,
+    "ma52": 370846.2,
     "aligned": false,
     "since": "20260518",
     "cycle_weeks": null,
@@ -294,9 +294,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -40.0,
-    "off_high_pct": -48.0,
-    "val13_eok": 2346.1
+    "off_peak_pct": -42.4,
+    "off_high_pct": -50.1,
+    "val13_eok": 2383.5
    },
    "delta": {
     "prev_yoy": 172.3,
@@ -313,12 +313,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 173200,
+    "close": 160600,
     "series": null,
-    "ma4": 131975.0,
-    "ma13": 164307.7,
-    "ma26": 185907.7,
-    "ma52": 175646.2,
+    "ma4": 128825.0,
+    "ma13": 163338.5,
+    "ma26": 185423.1,
+    "ma52": 175403.8,
     "aligned": false,
     "since": "20260622",
     "cycle_weeks": null,
@@ -326,9 +326,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -44.7,
-    "off_high_pct": -48.3,
-    "val13_eok": 4447.8
+    "off_peak_pct": -48.7,
+    "off_high_pct": -52.1,
+    "val13_eok": 4634.2
    },
    "delta": {
     "prev_yoy": 9.4,
@@ -345,12 +345,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 16570,
+    "close": 15440,
     "series": null,
-    "ma4": 15737.5,
-    "ma13": 17810.0,
-    "ma26": 20328.1,
-    "ma52": 24457.3,
+    "ma4": 15455.0,
+    "ma13": 17723.1,
+    "ma26": 20284.6,
+    "ma52": 24435.6,
     "aligned": false,
     "since": "20260601",
     "cycle_weeks": null,
@@ -358,9 +358,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -51.8,
-    "off_high_pct": -53.1,
-    "val13_eok": 2956.8
+    "off_peak_pct": -55.1,
+    "off_high_pct": -56.3,
+    "val13_eok": 3018.0
    },
    "delta": {
     "prev_yoy": 71.5,
@@ -377,12 +377,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 750000,
+    "close": 728000,
     "series": null,
-    "ma4": 664750.0,
-    "ma13": 833692.3,
-    "ma26": 945538.5,
-    "ma52": 1094711.5,
+    "ma4": 659250.0,
+    "ma13": 832000.0,
+    "ma26": 944692.3,
+    "ma52": 1094288.5,
     "aligned": false,
     "since": "20260511",
     "cycle_weeks": null,
@@ -390,9 +390,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -50.2,
-    "off_high_pct": -54.7,
-    "val13_eok": 6121.1
+    "off_peak_pct": -51.7,
+    "off_high_pct": -56.0,
+    "val13_eok": 6271.2
    },
    "delta": {
     "prev_yoy": 78.4,
@@ -409,12 +409,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 55100,
+    "close": 50500,
     "series": null,
-    "ma4": 46650.0,
-    "ma13": 63584.6,
-    "ma26": 72011.5,
-    "ma52": 85807.7,
+    "ma4": 45500.0,
+    "ma13": 63230.8,
+    "ma26": 71834.6,
+    "ma52": 85719.2,
     "aligned": false,
     "since": "20260601",
     "cycle_weeks": null,
@@ -422,9 +422,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -57.5,
-    "off_high_pct": -60.4,
-    "val13_eok": 8173.0
+    "off_peak_pct": -61.0,
+    "off_high_pct": -63.7,
+    "val13_eok": 8368.3
    },
    "delta": {
     "prev_yoy": -25.0,
@@ -473,12 +473,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 170800,
+    "close": 157600,
     "series": null,
-    "ma4": 161325.0,
-    "ma13": 189384.6,
-    "ma26": 181496.2,
-    "ma52": 131070.2,
+    "ma4": 158025.0,
+    "ma13": 188369.2,
+    "ma26": 180988.5,
+    "ma52": 130816.3,
     "aligned": false,
     "since": "20261102",
     "cycle_weeks": null,
@@ -486,8 +486,8 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -36.1,
-    "off_high_pct": -39.9,
+    "off_peak_pct": -41.1,
+    "off_high_pct": -44.5,
     "val13_eok": 14392.6
    },
    "delta": {
@@ -506,12 +506,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 52200,
+    "close": 49250,
     "series": null,
-    "ma4": 46825.0,
-    "ma13": 61834.6,
-    "ma26": 78294.2,
-    "ma52": 103231.7,
+    "ma4": 46087.5,
+    "ma13": 61607.7,
+    "ma26": 78180.8,
+    "ma52": 103175.0,
     "aligned": false,
     "since": "20260316",
     "cycle_weeks": null,
@@ -519,9 +519,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -65.2,
-    "off_high_pct": -66.3,
-    "val13_eok": 3591.8
+    "off_peak_pct": -67.1,
+    "off_high_pct": -68.2,
+    "val13_eok": 3624.8
    },
    "delta": {
     "prev_yoy": 390.8,
@@ -538,12 +538,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 182500,
+    "close": 170200,
     "series": null,
-    "ma4": 169800.0,
-    "ma13": 205676.9,
-    "ma26": 222426.9,
-    "ma52": 236936.5,
+    "ma4": 166725.0,
+    "ma13": 204730.8,
+    "ma26": 221953.8,
+    "ma52": 236700.0,
     "aligned": false,
     "since": "20260608",
     "cycle_weeks": null,
@@ -551,9 +551,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -53.2,
-    "off_high_pct": -57.2,
-    "val13_eok": 6436.7
+    "off_peak_pct": -56.4,
+    "off_high_pct": -60.0,
+    "val13_eok": 6559.5
    },
    "delta": {
     "prev_yoy": -1.6,
@@ -570,12 +570,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 36200,
+    "close": 34950,
     "series": null,
-    "ma4": 35075.0,
-    "ma13": 41192.3,
-    "ma26": 44232.7,
-    "ma52": 50574.0,
+    "ma4": 34762.5,
+    "ma13": 41096.2,
+    "ma26": 44184.6,
+    "ma52": 50550.0,
     "aligned": false,
     "since": "20260518",
     "cycle_weeks": null,
@@ -583,9 +583,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -43.3,
-    "off_high_pct": -47.5,
-    "val13_eok": 242.9
+    "off_peak_pct": -45.3,
+    "off_high_pct": -49.3,
+    "val13_eok": 246.8
    },
    "delta": {
     "prev_yoy": -33.1,
@@ -602,12 +602,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 82300,
+    "close": 77700,
     "series": null,
-    "ma4": 70825.0,
-    "ma13": 100323.1,
-    "ma26": 103565.4,
-    "ma52": 124692.3,
+    "ma4": 69675.0,
+    "ma13": 99969.2,
+    "ma26": 103388.5,
+    "ma52": 124603.8,
     "aligned": false,
     "since": "20260518",
     "cycle_weeks": null,
@@ -615,9 +615,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": false,
-    "off_peak_pct": -57.8,
-    "off_high_pct": -58.4,
-    "val13_eok": 2019.8
+    "off_peak_pct": -60.1,
+    "off_high_pct": -60.8,
+    "val13_eok": 2041.4
    },
    "delta": {
     "prev_yoy": -50.0,
@@ -634,12 +634,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 87500,
+    "close": 87700,
     "series": null,
-    "ma4": 86850.0,
-    "ma13": 95523.1,
-    "ma26": 100188.5,
-    "ma52": 95959.6,
+    "ma4": 86900.0,
+    "ma13": 95538.5,
+    "ma26": 100196.2,
+    "ma52": 95963.5,
     "aligned": false,
     "since": "20261006",
     "cycle_weeks": null,
@@ -647,9 +647,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -22.5,
-    "off_high_pct": -24.9,
-    "val13_eok": 4420.1
+    "off_peak_pct": -22.3,
+    "off_high_pct": -24.7,
+    "val13_eok": 4481.0
    },
    "delta": null,
    "entry_date": "20250728",
@@ -672,22 +672,22 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 150100,
+    "close": 137800,
     "series": null,
-    "ma4": 121425.0,
-    "ma13": 166246.2,
-    "ma26": 178311.5,
-    "ma52": 178530.8,
+    "ma4": 118350.0,
+    "ma13": 165300.0,
+    "ma26": 177838.5,
+    "ma52": 178294.2,
     "aligned": false,
     "since": "20260622",
     "cycle_weeks": null,
     "prep_weeks": null,
     "dc_4_13": true,
     "dc_4_26": true,
-    "vol_dc_13_26": true,
-    "off_peak_pct": -54.7,
-    "off_high_pct": -56.0,
-    "val13_eok": 2257.0
+    "vol_dc_13_26": false,
+    "off_peak_pct": -58.4,
+    "off_high_pct": -59.6,
+    "val13_eok": 2314.0
    },
    "delta": {
     "prev_yoy": 63.5,
@@ -704,12 +704,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 75600,
+    "close": 70300,
     "series": null,
-    "ma4": 67800.0,
-    "ma13": 91000.0,
-    "ma26": 126484.6,
-    "ma52": 167494.2,
+    "ma4": 66475.0,
+    "ma13": 90592.3,
+    "ma26": 126280.8,
+    "ma52": 167392.3,
     "aligned": false,
     "since": "20260526",
     "cycle_weeks": null,
@@ -717,9 +717,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -71.8,
-    "off_high_pct": -73.2,
-    "val13_eok": 1758.1
+    "off_peak_pct": -73.8,
+    "off_high_pct": -75.1,
+    "val13_eok": 1780.3
    },
    "delta": {
     "prev_yoy": 120.3,
@@ -768,12 +768,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 42100,
+    "close": 38200,
     "series": null,
-    "ma4": 37700.0,
-    "ma13": 48111.5,
-    "ma26": 51513.5,
-    "ma52": 65835.6,
+    "ma4": 36725.0,
+    "ma13": 47811.5,
+    "ma26": 51363.5,
+    "ma52": 65760.6,
     "aligned": false,
     "since": "20260511",
     "cycle_weeks": null,
@@ -781,9 +781,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -61.6,
-    "off_high_pct": -63.1,
-    "val13_eok": 719.5
+    "off_peak_pct": -65.1,
+    "off_high_pct": -66.5,
+    "val13_eok": 728.1
    },
    "delta": {
     "prev_yoy": 244.3,
@@ -800,12 +800,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 38550,
+    "close": 36250,
     "series": null,
-    "ma4": 36475.0,
-    "ma13": 41807.7,
-    "ma26": 45586.5,
-    "ma52": 48376.9,
+    "ma4": 35900.0,
+    "ma13": 41630.8,
+    "ma26": 45498.1,
+    "ma52": 48332.7,
     "aligned": false,
     "since": "20260706",
     "cycle_weeks": null,
@@ -813,9 +813,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -41.0,
-    "off_high_pct": -47.9,
-    "val13_eok": 1205.3
+    "off_peak_pct": -44.5,
+    "off_high_pct": -51.0,
+    "val13_eok": 1226.4
    },
    "delta": {
     "prev_yoy": -32.4,
@@ -832,12 +832,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 141400,
+    "close": 139300,
     "series": null,
-    "ma4": 137375.0,
-    "ma13": 136530.8,
-    "ma26": 131330.8,
-    "ma52": 131515.4,
+    "ma4": 136850.0,
+    "ma13": 136369.2,
+    "ma26": 131250.0,
+    "ma52": 131475.0,
     "aligned": false,
     "since": "20260323",
     "cycle_weeks": null,
@@ -845,9 +845,9 @@
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": true,
-    "off_peak_pct": -12.2,
-    "off_high_pct": -16.3,
-    "val13_eok": 1221.2
+    "off_peak_pct": -13.5,
+    "off_high_pct": -17.6,
+    "val13_eok": 1248.0
    },
    "delta": {
     "prev_yoy": 52.3,
@@ -864,12 +864,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 69500,
+    "close": 65000,
     "series": null,
-    "ma4": 58400.0,
-    "ma13": 65365.4,
-    "ma26": 66832.7,
-    "ma52": 73710.6,
+    "ma4": 57275.0,
+    "ma13": 65019.2,
+    "ma26": 66659.6,
+    "ma52": 73624.0,
     "aligned": false,
     "since": "20260608",
     "cycle_weeks": null,
@@ -877,9 +877,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": false,
-    "off_peak_pct": -51.8,
-    "off_high_pct": -53.0,
-    "val13_eok": 1185.3
+    "off_peak_pct": -54.9,
+    "off_high_pct": -56.1,
+    "val13_eok": 1224.2
    },
    "delta": {
     "prev_yoy": 89.6,
@@ -911,7 +911,7 @@
     "vol_dc_13_26": true,
     "off_peak_pct": -18.7,
     "off_high_pct": -22.9,
-    "val13_eok": 6781.2
+    "val13_eok": 6889.9
    },
    "delta": null,
    "entry_date": "20260706",
@@ -934,12 +934,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 192600,
+    "close": 183100,
     "series": null,
-    "ma4": 182375.0,
-    "ma13": 220923.1,
-    "ma26": 246482.0,
-    "ma52": 274674.8,
+    "ma4": 180000.0,
+    "ma13": 220192.3,
+    "ma26": 246116.6,
+    "ma52": 274492.1,
     "aligned": false,
     "since": "20251215",
     "cycle_weeks": null,
@@ -947,9 +947,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -54.8,
-    "off_high_pct": -52.7,
-    "val13_eok": 4219.7
+    "off_peak_pct": -57.0,
+    "off_high_pct": -55.0,
+    "val13_eok": 4286.2
    },
    "delta": {
     "prev_yoy": 320.8,
@@ -998,12 +998,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 31650,
+    "close": 29500,
     "series": null,
-    "ma4": 27275.0,
-    "ma13": 32661.5,
-    "ma26": 35880.8,
-    "ma52": 38855.8,
+    "ma4": 26737.5,
+    "ma13": 32496.2,
+    "ma26": 35798.1,
+    "ma52": 38814.4,
     "aligned": false,
     "since": "20250811",
     "cycle_weeks": null,
@@ -1011,9 +1011,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -41.8,
-    "off_high_pct": -43.6,
-    "val13_eok": 1252.9
+    "off_peak_pct": -45.8,
+    "off_high_pct": -47.4,
+    "val13_eok": 1271.1
    },
    "delta": {
     "prev_yoy": 49.3,
@@ -1030,12 +1030,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 603000,
+    "close": 548000,
     "series": null,
-    "ma4": 456000.0,
-    "ma13": 543461.5,
-    "ma26": 694384.6,
-    "ma52": 840211.5,
+    "ma4": 442250.0,
+    "ma13": 539230.8,
+    "ma26": 692269.2,
+    "ma52": 839153.8,
     "aligned": false,
     "since": "20260608",
     "cycle_weeks": null,
@@ -1043,9 +1043,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -57.0,
-    "off_high_pct": -57.8,
-    "val13_eok": 3969.1
+    "off_peak_pct": -60.9,
+    "off_high_pct": -61.7,
+    "val13_eok": 4162.5
    },
    "delta": {
     "prev_yoy": 48.8,
@@ -1062,12 +1062,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 594000,
+    "close": 513000,
     "series": null,
-    "ma4": 474125.0,
-    "ma13": 420692.3,
-    "ma26": 449711.5,
-    "ma52": 543096.2,
+    "ma4": 453875.0,
+    "ma13": 414461.5,
+    "ma26": 446596.2,
+    "ma52": 541538.5,
     "aligned": false,
     "since": "20260615",
     "cycle_weeks": null,
@@ -1075,9 +1075,9 @@
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": true,
-    "off_peak_pct": -26.7,
-    "off_high_pct": -39.3,
-    "val13_eok": 2224.4
+    "off_peak_pct": -36.7,
+    "off_high_pct": -47.6,
+    "val13_eok": 2424.6
    },
    "delta": null,
    "watch_note": null
@@ -1087,12 +1087,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 319000,
+    "close": 306500,
     "series": null,
-    "ma4": 272500.0,
-    "ma13": 312423.1,
-    "ma26": 347846.2,
-    "ma52": 336634.6,
+    "ma4": 269375.0,
+    "ma13": 311461.5,
+    "ma26": 347365.4,
+    "ma52": 336394.2,
     "aligned": false,
     "since": "20260831",
     "cycle_weeks": null,
@@ -1100,9 +1100,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": false,
-    "off_peak_pct": -30.9,
-    "off_high_pct": -32.8,
-    "val13_eok": 4867.3
+    "off_peak_pct": -33.6,
+    "off_high_pct": -35.5,
+    "val13_eok": 4934.8
    },
    "delta": {
     "prev_yoy": 197.9,
@@ -1120,12 +1120,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 2434000,
+    "close": 2217000,
     "series": null,
-    "ma4": 1911000.0,
-    "ma13": 2213615.4,
-    "ma26": 2601423.1,
-    "ma52": 2690596.2,
+    "ma4": 1856750.0,
+    "ma13": 2196923.1,
+    "ma26": 2593076.9,
+    "ma52": 2686423.1,
     "aligned": false,
     "since": "20260622",
     "cycle_weeks": null,
@@ -1133,9 +1133,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -44.7,
-    "off_high_pct": -48.7,
-    "val13_eok": 5190.0
+    "off_peak_pct": -49.6,
+    "off_high_pct": -53.2,
+    "val13_eok": 5378.0
    },
    "delta": {
     "prev_yoy": 106.1,
@@ -1152,12 +1152,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 273000,
+    "close": 255000,
     "series": null,
-    "ma4": 260375.0,
-    "ma13": 340346.2,
-    "ma26": 430750.0,
-    "ma52": 507682.7,
+    "ma4": 255875.0,
+    "ma13": 338961.5,
+    "ma26": 430057.7,
+    "ma52": 507336.5,
     "aligned": false,
     "since": "20260629",
     "cycle_weeks": null,
@@ -1165,9 +1165,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -60.8,
-    "off_high_pct": -64.3,
-    "val13_eok": 4581.3
+    "off_peak_pct": -63.4,
+    "off_high_pct": -66.7,
+    "val13_eok": 4634.0
    },
    "delta": {
     "prev_yoy": 188.9,
@@ -1184,12 +1184,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 854000,
+    "close": 802000,
     "series": null,
-    "ma4": 745000.0,
-    "ma13": 902153.8,
-    "ma26": 1085692.3,
-    "ma52": 868317.3,
+    "ma4": 732000.0,
+    "ma13": 898153.8,
+    "ma26": 1083692.3,
+    "ma52": 867317.3,
     "aligned": false,
     "since": "20260727",
     "cycle_weeks": null,
@@ -1197,9 +1197,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -52.0,
-    "off_high_pct": -61.0,
-    "val13_eok": 26098.6
+    "off_peak_pct": -54.9,
+    "off_high_pct": -63.4,
+    "val13_eok": 26586.6
    },
    "delta": {
     "prev_yoy": 124.4,
@@ -1216,12 +1216,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 44750,
+    "close": 41600,
     "series": null,
-    "ma4": 41037.5,
-    "ma13": 48823.1,
-    "ma26": 47798.1,
-    "ma52": 45707.7,
+    "ma4": 40250.0,
+    "ma13": 48580.8,
+    "ma26": 47676.9,
+    "ma52": 45647.1,
     "aligned": false,
     "since": "20261102",
     "cycle_weeks": null,
@@ -1229,9 +1229,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": 0.0,
-    "off_high_pct": -51.4,
-    "val13_eok": 4709.5
+    "off_peak_pct": -2.3,
+    "off_high_pct": -54.8,
+    "val13_eok": 4787.7
    },
    "delta": {
     "prev_yoy": -4.3,
@@ -1280,12 +1280,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 61500,
+    "close": 56500,
     "series": null,
-    "ma4": 53875.0,
-    "ma13": 60707.7,
-    "ma26": 69215.4,
-    "ma52": 83423.1,
+    "ma4": 52625.0,
+    "ma13": 60323.1,
+    "ma26": 69023.1,
+    "ma52": 83326.9,
     "aligned": false,
     "since": "20260629",
     "cycle_weeks": null,
@@ -1293,9 +1293,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -56.2,
-    "off_high_pct": -63.8,
-    "val13_eok": 891.1
+    "off_peak_pct": -59.7,
+    "off_high_pct": -66.8,
+    "val13_eok": 915.1
    },
    "delta": null,
    "watch_note": null
@@ -2168,15 +2168,15 @@
    "status": "주도주",
    "metrics": {
     "date": "20261130",
-    "close": 65600,
+    "close": 67100,
     "series": [
      {
       "d": "20261130",
-      "c": 65600,
-      "m4": 63325.0,
-      "m13": 55926.9,
-      "m26": 51032.7,
-      "m52": 44611.5
+      "c": 67100,
+      "m4": 63700.0,
+      "m13": 56042.3,
+      "m26": 51090.4,
+      "m52": 44640.4
      },
      {
       "d": "20261123",
@@ -2491,10 +2491,10 @@
       "m52": 25383.8
      }
     ],
-    "ma4": 63325.0,
-    "ma13": 55926.9,
-    "ma26": 51032.7,
-    "ma52": 44611.5,
+    "ma4": 63700.0,
+    "ma13": 56042.3,
+    "ma26": 51090.4,
+    "ma52": 44640.4,
     "aligned": true,
     "since": "20261026",
     "cycle_weeks": 5,
@@ -2502,9 +2502,9 @@
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": false,
-    "off_peak_pct": -4.7,
-    "off_high_pct": -6.7,
-    "val13_eok": 6769.5
+    "off_peak_pct": -2.5,
+    "off_high_pct": -4.6,
+    "val13_eok": 6927.6
    },
    "delta": {
     "prev_yoy": -18.5,
@@ -2598,12 +2598,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 93000,
+    "close": 84800,
     "series": null,
-    "ma4": 78825.0,
-    "ma13": 73146.2,
-    "ma26": 73688.5,
-    "ma52": 72736.5,
+    "ma4": 76775.0,
+    "ma13": 72515.4,
+    "ma26": 73373.1,
+    "ma52": 72578.8,
     "aligned": false,
     "since": "20260706",
     "cycle_weeks": null,
@@ -2611,9 +2611,9 @@
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": true,
-    "off_peak_pct": -20.9,
-    "off_high_pct": -39.3,
-    "val13_eok": 2872.7
+    "off_peak_pct": -27.8,
+    "off_high_pct": -44.7,
+    "val13_eok": 3290.7
    },
    "delta": {
     "prev_yoy": 7.6,
@@ -2799,18 +2799,18 @@
   },
   "396300": {
    "name": "HT로보틱스",
-   "status": "주도주",
+   "status": "후보",
    "metrics": {
     "date": "20261130",
-    "close": 6960,
+    "close": 6250,
     "series": [
      {
       "d": "20261130",
-      "c": 6960,
-      "m4": 6565.0,
-      "m13": 6698.8,
-      "m26": 5346.0,
-      "m52": 4741.2
+      "c": 6250,
+      "m4": 6387.5,
+      "m13": 6644.2,
+      "m26": 5318.7,
+      "m52": 4727.5
      },
      {
       "d": "20261123",
@@ -3125,10 +3125,10 @@
       "m52": 2981.7
      }
     ],
-    "ma4": 6565.0,
-    "ma13": 6698.8,
-    "ma26": 5346.0,
-    "ma52": 4741.2,
+    "ma4": 6387.5,
+    "ma13": 6644.2,
+    "ma26": 5318.7,
+    "ma52": 4727.5,
     "aligned": false,
     "since": "20261123",
     "cycle_weeks": null,
@@ -3136,9 +3136,9 @@
     "dc_4_13": true,
     "dc_4_26": false,
     "vol_dc_13_26": false,
-    "off_peak_pct": -24.4,
-    "off_high_pct": -40.5,
-    "val13_eok": 1894.0
+    "off_peak_pct": -32.1,
+    "off_high_pct": -46.5,
+    "val13_eok": 1902.3
    },
    "delta": {
     "prev_yoy": -233.4,
@@ -3148,10 +3148,10 @@
     "accel": true,
     "desc": "2026 3Q누적 YoY +999.0% vs 2024 연간 -233.4% → 델타 +1232.4%p [강한 가속]"
    },
-   "watch_note": null,
+   "watch_note": "준비기간 산출 불가(상장 기간·주봉 자료 부족)",
    "entry_date": "20261012",
    "entry_reason": "주봉 4>13>26>52주선 정배열 형성(2026-10-12) — 4주 6,732 > 13주 5,154 > 26주 4,931 > 52주 4,161 · 준비기간 40주 · 실적 2026 반기 YoY +999.0% vs 2024 연간 -233.4% → 델타 +1232.4%p [강한 가속]",
-   "judged_date": "20261016",
+   "judged_date": "20261207",
    "exit_date": null,
    "exit_reason": null,
    "cycle_weeks": null,
@@ -3520,12 +3520,12 @@
    "status": "관찰",
    "metrics": {
     "date": "20261130",
-    "close": 460000,
+    "close": 455000,
     "series": null,
-    "ma4": 448250.0,
-    "ma13": 502269.2,
-    "ma26": 492750.0,
-    "ma52": 469913.5,
+    "ma4": 447000.0,
+    "ma13": 501884.6,
+    "ma26": 492557.7,
+    "ma52": 469817.3,
     "aligned": false,
     "since": "20260622",
     "cycle_weeks": null,
@@ -3533,9 +3533,9 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": false,
-    "off_peak_pct": -33.8,
-    "off_high_pct": -36.4,
-    "val13_eok": 13118.1
+    "off_peak_pct": -34.5,
+    "off_high_pct": -37.1,
+    "val13_eok": 13515.7
    },
    "delta": {
     "prev_yoy": -574.1,
@@ -4482,15 +4482,15 @@
    "status": "주도주",
    "metrics": {
     "date": "20261130",
-    "close": 25850,
+    "close": 31650,
     "series": [
      {
       "d": "20261130",
-      "c": 25850,
-      "m4": 16552.5,
-      "m13": 16363.8,
-      "m26": 14519.6,
-      "m52": 12499.8
+      "c": 31650,
+      "m4": 18002.5,
+      "m13": 16810.0,
+      "m26": 14742.7,
+      "m52": 12611.3
      },
      {
       "d": "20261123",
@@ -4805,10 +4805,10 @@
       "m52": 7837.1
      }
     ],
-    "ma4": 16552.5,
-    "ma13": 16363.8,
-    "ma26": 14519.6,
-    "ma52": 12499.8,
+    "ma4": 18002.5,
+    "ma13": 16810.0,
+    "ma26": 14742.7,
+    "ma52": 12611.3,
     "aligned": true,
     "since": "20261130",
     "cycle_weeks": 0,
@@ -4817,8 +4817,8 @@
     "dc_4_26": false,
     "vol_dc_13_26": false,
     "off_peak_pct": 0.0,
-    "off_high_pct": -15.4,
-    "val13_eok": 2998.5
+    "off_high_pct": -5.8,
+    "val13_eok": 3454.9
    },
    "delta": {
     "prev_yoy": 7.7,
@@ -5400,15 +5400,15 @@
    "status": "주도주",
    "metrics": {
     "date": "20261130",
-    "close": 265000,
+    "close": 220500,
     "series": [
      {
       "d": "20261130",
-      "c": 265000,
-      "m4": 239250.0,
-      "m13": 168846.2,
-      "m26": 145546.2,
-      "m52": 133525.0
+      "c": 220500,
+      "m4": 228125.0,
+      "m13": 165423.1,
+      "m26": 143834.6,
+      "m52": 132669.2
      },
      {
       "d": "20261123",
@@ -5723,10 +5723,10 @@
       "m52": 111338.5
      }
     ],
-    "ma4": 239250.0,
-    "ma13": 168846.2,
-    "ma26": 145546.2,
-    "ma52": 133525.0,
+    "ma4": 228125.0,
+    "ma13": 165423.1,
+    "ma26": 143834.6,
+    "ma52": 132669.2,
     "aligned": true,
     "since": "20261102",
     "cycle_weeks": 4,
@@ -5734,9 +5734,9 @@
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": false,
-    "off_peak_pct": 0.0,
-    "off_high_pct": -8.9,
-    "val13_eok": 2876.2
+    "off_peak_pct": -12.7,
+    "off_high_pct": -24.2,
+    "val13_eok": 3007.3
    },
    "delta": {
     "prev_yoy": -115.3,
@@ -5790,15 +5790,15 @@
    "status": "주도주",
    "metrics": {
     "date": "20261130",
-    "close": 51900,
+    "close": 54800,
     "series": [
      {
       "d": "20261130",
-      "c": 51900,
-      "m4": 40887.5,
-      "m13": 27153.1,
-      "m26": 20433.8,
-      "m52": 18438.5
+      "c": 54800,
+      "m4": 41612.5,
+      "m13": 27376.2,
+      "m26": 20545.4,
+      "m52": 18494.2
      },
      {
       "d": "20261123",
@@ -6113,10 +6113,10 @@
       "m52": 18966.9
      }
     ],
-    "ma4": 40887.5,
-    "ma13": 27153.1,
-    "ma26": 20433.8,
-    "ma52": 18438.5,
+    "ma4": 41612.5,
+    "ma13": 27376.2,
+    "ma26": 20545.4,
+    "ma52": 18494.2,
     "aligned": true,
     "since": "20261109",
     "cycle_weeks": 3,
@@ -6125,8 +6125,8 @@
     "dc_4_26": false,
     "vol_dc_13_26": false,
     "off_peak_pct": 0.0,
-    "off_high_pct": -3.4,
-    "val13_eok": 2735.6
+    "off_high_pct": -12.2,
+    "val13_eok": 3011.0
    },
    "delta": {
     "prev_yoy": -28.8,
@@ -6152,18 +6152,18 @@
   },
   "18064K": {
    "name": "한진칼우",
-   "status": "주도주",
+   "status": "후보",
    "metrics": {
     "date": "20261130",
-    "close": 101300,
+    "close": 84100,
     "series": [
      {
       "d": "20261130",
-      "c": 101300,
-      "m4": 106200.0,
-      "m13": 56730.8,
-      "m26": 42888.5,
-      "m52": 39586.5
+      "c": 84100,
+      "m4": 101900.0,
+      "m13": 55407.7,
+      "m26": 42226.9,
+      "m52": 39255.8
      },
      {
       "d": "20261123",
@@ -6478,10 +6478,10 @@
       "m52": 35234.6
      }
     ],
-    "ma4": 106200.0,
-    "ma13": 56730.8,
-    "ma26": 42888.5,
-    "ma52": 39586.5,
+    "ma4": 101900.0,
+    "ma13": 55407.7,
+    "ma26": 42226.9,
+    "ma52": 39255.8,
     "aligned": true,
     "since": "20261116",
     "cycle_weeks": 2,
@@ -6489,15 +6489,15 @@
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": false,
-    "off_peak_pct": -9.4,
-    "off_high_pct": -34.2,
-    "val13_eok": 1292.3
+    "off_peak_pct": -24.8,
+    "off_high_pct": -45.4,
+    "val13_eok": 1315.5
    },
    "delta": null,
-   "watch_note": null,
+   "watch_note": "실적 델타 산출 불가(DART 자료 없음·우선주 등)",
    "entry_date": "20261116",
    "entry_reason": "주봉 4>13>26>52주선 정배열 형성(2026-11-16) — 4주 100,575 > 13주 51,280 > 26주 40,021 > 52주 38,271 · 준비기간 16주",
-   "judged_date": "20261126",
+   "judged_date": "20261207",
    "exit_date": null,
    "exit_reason": null,
    "cycle_weeks": 2,
@@ -6506,7 +6506,7 @@
    "warned_dc413": false,
    "warned_voldc": false,
    "warned_delta": false,
-   "warned_mdd": false,
+   "warned_mdd": true,
    "warned_triple": false
   },
   "352820": {
@@ -6546,15 +6546,15 @@
    "status": "후보",
    "metrics": {
     "date": "20261130",
-    "close": 173000,
+    "close": 166400,
     "series": [
      {
       "d": "20261130",
-      "c": 173000,
-      "m4": 142625.0,
-      "m13": 100661.5,
-      "m26": 78230.8,
-      "m52": 70509.6
+      "c": 166400,
+      "m4": 140975.0,
+      "m13": 100153.8,
+      "m26": 77976.9,
+      "m52": 70382.7
      },
      {
       "d": "20261123",
@@ -6869,10 +6869,10 @@
       "m52": 64938.5
      }
     ],
-    "ma4": 142625.0,
-    "ma13": 100661.5,
-    "ma26": 78230.8,
-    "ma52": 70509.6,
+    "ma4": 140975.0,
+    "ma13": 100153.8,
+    "ma26": 77976.9,
+    "ma52": 70382.7,
     "aligned": true,
     "since": "20261026",
     "cycle_weeks": 5,
@@ -6880,9 +6880,9 @@
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": false,
-    "off_peak_pct": -0.9,
-    "off_high_pct": -12.0,
-    "val13_eok": 2586.9
+    "off_peak_pct": -4.6,
+    "off_high_pct": -18.0,
+    "val13_eok": 2762.7
    },
    "delta": {
     "prev_yoy": 20.2,
@@ -6922,18 +6922,18 @@
   },
   "456010": {
    "name": "아이씨티케이",
-   "status": "주도주",
+   "status": "후보",
    "metrics": {
     "date": "20261130",
-    "close": 36000,
+    "close": 33700,
     "series": [
      {
       "d": "20261130",
-      "c": 36000,
-      "m4": 21505.0,
-      "m13": 20745.4,
-      "m26": 18756.5,
-      "m52": 18695.6
+      "c": 33700,
+      "m4": 20930.0,
+      "m13": 20568.5,
+      "m26": 18668.1,
+      "m52": 18651.3
      },
      {
       "d": "20261123",
@@ -7248,10 +7248,10 @@
       "m52": 15192.1
      }
     ],
-    "ma4": 21505.0,
-    "ma13": 20745.4,
-    "ma26": 18756.5,
-    "ma52": 18695.6,
+    "ma4": 20930.0,
+    "ma13": 20568.5,
+    "ma26": 18668.1,
+    "ma52": 18651.3,
     "aligned": true,
     "since": "20261130",
     "cycle_weeks": 0,
@@ -7260,14 +7260,14 @@
     "dc_4_26": false,
     "vol_dc_13_26": false,
     "off_peak_pct": 0.0,
-    "off_high_pct": -9.9,
-    "val13_eok": 1069.7
+    "off_high_pct": -24.5,
+    "val13_eok": 1297.8
    },
    "delta": null,
-   "watch_note": null,
+   "watch_note": "실적 델타 산출 불가(DART 자료 없음·우선주 등)",
    "entry_date": "20261130",
    "entry_reason": "주봉 4>13>26>52주선 정배열 형성(2026-11-30) — 4주 21,505 > 13주 20,745 > 26주 18,756 > 52주 18,695 · 준비기간 18주",
-   "judged_date": "20261203",
+   "judged_date": "20261207",
    "exit_date": null,
    "exit_reason": null,
    "cycle_weeks": 0,
@@ -7928,14 +7928,46 @@
    "name": "아이씨티케이",
    "when": "2026-11-30",
    "reason": "주봉 4>13>26>52주선 정배열 형성(2026-11-30) — 4주 21,505 > 13주 20,745 > 26주 18,756 > 52주 18,695 · 준비기간 18주"
+  },
+  {
+   "date": "20261204",
+   "type": "경고",
+   "code": "18064K",
+   "name": "한진칼우",
+   "when": "2026-12-04",
+   "reason": "공세 고점 대비 -20% 초과 조정(-24.8%) — 공세종말점 신호"
+  },
+  {
+   "date": "20261207",
+   "type": "후보",
+   "code": "396300",
+   "name": "HT로보틱스",
+   "when": "2026-12-07",
+   "reason": "기준 정비 — 진입 관문 미충족으로 주도주에서 후보로 재분류(탈락 아님) · 미충족: 준비기간 산출 불가(상장 기간·주봉 자료 부족)"
+  },
+  {
+   "date": "20261207",
+   "type": "후보",
+   "code": "18064K",
+   "name": "한진칼우",
+   "when": "2026-12-07",
+   "reason": "기준 정비 — 진입 관문 미충족으로 주도주에서 후보로 재분류(탈락 아님) · 미충족: 실적 델타 산출 불가(DART 자료 없음·우선주 등)"
+  },
+  {
+   "date": "20261207",
+   "type": "후보",
+   "code": "456010",
+   "name": "아이씨티케이",
+   "when": "2026-12-07",
+   "reason": "기준 정비 — 진입 관문 미충족으로 주도주에서 후보로 재분류(탈락 아님) · 미충족: 실적 델타 산출 불가(DART 자료 없음·우선주 등)"
   }
  ],
  "market": {
-  "date": "20261203",
-  "kospi_close": 5518.27,
-  "kospi_ma50": 5741.78,
-  "disparity_50d": 96.1
+  "date": "20261204",
+  "kospi_close": 5241.55,
+  "kospi_ma50": 5706.46,
+  "disparity_50d": 91.9
  },
- "last_collect": "20261203",
+ "last_collect": "20261204",
  "engine": "v2-weekly-4-13-26-52"
 }
