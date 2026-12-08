@@ -4,13 +4,13 @@
    "name": "유한양행",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 77500,
+    "date": "20261207",
+    "close": 77700,
     "series": null,
-    "ma4": 80350.0,
-    "ma13": 78353.8,
-    "ma26": 77280.8,
-    "ma52": 89105.8,
+    "ma4": 79675.0,
+    "ma13": 78200.0,
+    "ma26": 77288.5,
+    "ma52": 88344.2,
     "aligned": false,
     "since": "20241111",
     "cycle_weeks": null,
@@ -18,9 +18,19 @@
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": true,
-    "off_peak_pct": -43.4,
-    "off_high_pct": -34.0,
-    "val13_eok": 936.0
+    "off_peak_pct": -43.2,
+    "off_high_pct": -33.8,
+    "val13_eok": 884.1,
+    "pre": {
+     "pair": "26-52",
+     "gap_pct": -12.51,
+     "speed_pp": 0.76,
+     "eta_weeks": 16.39,
+     "above_ma4": false,
+     "prep_next": 25,
+     "surge9_pct": 6.3
+    },
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 90.2,
@@ -30,19 +40,20 @@
     "accel": false,
     "desc": "2026 3Q누적 YoY +50.8% vs 2025 연간 +90.2% → 델타 -39.4%p [위험]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "000660": {
    "name": "SK하이닉스",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 1268000,
+    "date": "20261207",
+    "close": 1227000,
     "series": null,
-    "ma4": 1176750.0,
-    "ma13": 1450692.3,
-    "ma26": 1710269.2,
-    "ma52": 1402250.0,
+    "ma4": 1175750.0,
+    "ma13": 1404538.5,
+    "ma26": 1674192.3,
+    "ma52": 1414576.9,
     "aligned": false,
     "since": "20260720",
     "cycle_weeks": null,
@@ -50,9 +61,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -54.1,
-    "off_high_pct": -57.5,
-    "val13_eok": 248863.6
+    "off_peak_pct": -55.6,
+    "off_high_pct": -58.9,
+    "val13_eok": 226196.2,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 101.2,
@@ -62,19 +75,20 @@
     "accel": true,
     "desc": "2026 3Q누적 YoY +632.1% vs 2025 연간 +101.2% → 델타 +530.9%p [강한 가속]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "003230": {
    "name": "삼양식품",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 1254000,
+    "date": "20261207",
+    "close": 1255000,
     "series": null,
-    "ma4": 1250000.0,
-    "ma13": 1229846.2,
-    "ma26": 1226576.9,
-    "ma52": 1227076.9,
+    "ma4": 1263500.0,
+    "ma13": 1228769.2,
+    "ma26": 1231153.8,
+    "ma52": 1226903.8,
     "aligned": false,
     "since": "20260928",
     "cycle_weeks": null,
@@ -82,9 +96,19 @@
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": true,
-    "off_peak_pct": -3.8,
-    "off_high_pct": -19.5,
-    "val13_eok": 2657.8
+    "off_peak_pct": -3.7,
+    "off_high_pct": -19.4,
+    "val13_eok": 2322.3,
+    "pre": {
+     "pair": "13-26",
+     "gap_pct": -0.19,
+     "speed_pp": -0.49,
+     "eta_weeks": null,
+     "above_ma4": false,
+     "prep_next": 40,
+     "surge9_pct": 7.1
+    },
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 52.1,
@@ -95,7 +119,8 @@
     "desc": "2026 3Q누적 YoY +49.9% vs 2025 연간 +52.1% → 델타 -2.2%p [경계]"
    },
    "watch_note": null,
-   "judged_date": "20261130"
+   "judged_date": "20261130",
+   "presignal": null
   },
   "005380": {
    "name": "현대차",
@@ -133,13 +158,13 @@
    "name": "삼성전자",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 190900,
+    "date": "20261207",
+    "close": 186100,
     "series": null,
-    "ma4": 189775.0,
-    "ma13": 226753.8,
-    "ma26": 254800.0,
-    "ma52": 225171.2,
+    "ma4": 184275.0,
+    "ma13": 220946.2,
+    "ma26": 249473.1,
+    "ma52": 226615.4,
     "aligned": false,
     "since": "20260720",
     "cycle_weeks": null,
@@ -147,9 +172,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -46.1,
-    "off_high_pct": -49.0,
-    "val13_eok": 192085.9
+    "off_peak_pct": -47.4,
+    "off_high_pct": -50.3,
+    "val13_eok": 174989.5,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 33.2,
@@ -159,19 +186,20 @@
     "accel": true,
     "desc": "2026 3Q누적 YoY +783.1% vs 2025 연간 +33.2% → 델타 +749.9%p [강한 가속]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "005935": {
    "name": "삼성전자우",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 158500,
+    "date": "20261207",
+    "close": 154400,
     "series": null,
-    "ma4": 154575.0,
-    "ma13": 175553.8,
-    "ma26": 185584.6,
-    "ma52": 160571.2,
+    "ma4": 149925.0,
+    "ma13": 172369.2,
+    "ma26": 183465.4,
+    "ma52": 161901.9,
     "aligned": false,
     "since": "20261012",
     "cycle_weeks": null,
@@ -179,9 +207,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -28.0,
-    "off_high_pct": -34.9,
-    "val13_eok": 33441.4
+    "off_peak_pct": -29.8,
+    "off_high_pct": -36.6,
+    "val13_eok": 31343.9,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": null,
    "watch_note": null,
@@ -197,29 +227,32 @@
    "warned_voldc": false,
    "warned_delta": false,
    "warned_mdd": false,
-   "warned_triple": false
+   "warned_triple": false,
+   "presignal": null
   },
   "007660": {
    "name": "이수페타시스",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 78100,
+    "date": "20261207",
+    "close": 77000,
     "series": null,
-    "ma4": 76150.0,
-    "ma13": 93576.9,
-    "ma26": 97319.2,
-    "ma52": 109348.1,
+    "ma4": 72950.0,
+    "ma13": 90946.2,
+    "ma26": 95523.1,
+    "ma52": 108205.8,
     "aligned": false,
     "since": "20260608",
     "cycle_weeks": null,
     "prep_weeks": null,
     "dc_4_13": true,
     "dc_4_26": true,
-    "vol_dc_13_26": true,
-    "off_peak_pct": -39.6,
-    "off_high_pct": -52.5,
-    "val13_eok": 3947.1
+    "vol_dc_13_26": false,
+    "off_peak_pct": -40.4,
+    "off_high_pct": -53.2,
+    "val13_eok": 3800.8,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 100.9,
@@ -229,19 +262,20 @@
     "accel": false,
     "desc": "2026 3Q누적 YoY +62.4% vs 2025 연간 +100.9% → 델타 -38.5%p [위험]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "009150": {
    "name": "삼성전기",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 981000,
+    "date": "20261207",
+    "close": 958000,
     "series": null,
-    "ma4": 857750.0,
-    "ma13": 1171461.5,
-    "ma26": 1365307.7,
-    "ma52": 985557.7,
+    "ma4": 879500.0,
+    "ma13": 1136230.8,
+    "ma26": 1335615.4,
+    "ma52": 998442.3,
     "aligned": false,
     "since": "20261006",
     "cycle_weeks": null,
@@ -249,9 +283,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -38.0,
-    "off_high_pct": -59.4,
-    "val13_eok": 42107.3
+    "off_peak_pct": -39.4,
+    "off_high_pct": -60.4,
+    "val13_eok": 39637.6,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 24.3,
@@ -274,19 +310,20 @@
    "warned_voldc": false,
    "warned_delta": false,
    "warned_mdd": false,
-   "warned_triple": false
+   "warned_triple": false,
+   "presignal": null
   },
   "009540": {
    "name": "HD한국조선해양",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 243500,
+    "date": "20261207",
+    "close": 252500,
     "series": null,
-    "ma4": 233500.0,
-    "ma13": 274730.8,
-    "ma26": 322326.9,
-    "ma52": 370846.2,
+    "ma4": 237000.0,
+    "ma13": 265961.5,
+    "ma26": 316692.3,
+    "ma52": 367038.5,
     "aligned": false,
     "since": "20260518",
     "cycle_weeks": null,
@@ -294,9 +331,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -42.4,
-    "off_high_pct": -50.1,
-    "val13_eok": 2383.5
+    "off_peak_pct": -40.3,
+    "off_high_pct": -48.3,
+    "val13_eok": 2174.8,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 172.3,
@@ -306,19 +345,20 @@
     "accel": false,
     "desc": "2026 3Q누적 YoY +37.3% vs 2025 연간 +172.3% → 델타 -135.0%p [위험]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "010120": {
    "name": "LS ELECTRIC",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 160600,
+    "date": "20261207",
+    "close": 156000,
     "series": null,
-    "ma4": 128825.0,
-    "ma13": 163338.5,
-    "ma26": 185423.1,
-    "ma52": 175403.8,
+    "ma4": 135775.0,
+    "ma13": 159230.8,
+    "ma26": 182676.9,
+    "ma52": 176363.5,
     "aligned": false,
     "since": "20260622",
     "cycle_weeks": null,
@@ -326,9 +366,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -48.7,
-    "off_high_pct": -52.1,
-    "val13_eok": 4634.2
+    "off_peak_pct": -50.2,
+    "off_high_pct": -53.4,
+    "val13_eok": 4427.3,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 9.4,
@@ -338,19 +380,20 @@
     "accel": true,
     "desc": "2026 3Q누적 YoY +131.7% vs 2025 연간 +9.4% → 델타 +122.3%p [강한 가속]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "010140": {
    "name": "삼성중공업",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 15440,
+    "date": "20261207",
+    "close": 15420,
     "series": null,
-    "ma4": 15455.0,
-    "ma13": 17723.1,
-    "ma26": 20284.6,
-    "ma52": 24435.6,
+    "ma4": 15142.5,
+    "ma13": 17258.5,
+    "ma26": 19840.8,
+    "ma52": 24225.2,
     "aligned": false,
     "since": "20260601",
     "cycle_weeks": null,
@@ -358,9 +401,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -55.1,
-    "off_high_pct": -56.3,
-    "val13_eok": 3018.0
+    "off_peak_pct": -55.2,
+    "off_high_pct": -56.4,
+    "val13_eok": 2836.9,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 71.5,
@@ -370,19 +415,20 @@
     "accel": false,
     "desc": "2026 3Q누적 YoY +42.1% vs 2025 연간 +71.5% → 델타 -29.4%p [경계]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "012450": {
    "name": "한화에어로스페이스",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 728000,
+    "date": "20261207",
+    "close": 714000,
     "series": null,
-    "ma4": 659250.0,
-    "ma13": 832000.0,
-    "ma26": 944692.3,
-    "ma52": 1094288.5,
+    "ma4": 675750.0,
+    "ma13": 803230.8,
+    "ma26": 930423.1,
+    "ma52": 1089403.8,
     "aligned": false,
     "since": "20260511",
     "cycle_weeks": null,
@@ -390,9 +436,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -51.7,
-    "off_high_pct": -56.0,
-    "val13_eok": 6271.2
+    "off_peak_pct": -52.6,
+    "off_high_pct": -56.9,
+    "val13_eok": 5822.4,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 78.4,
@@ -402,19 +450,20 @@
     "accel": false,
     "desc": "2026 3Q누적 YoY -46.2% vs 2025 연간 +78.4% → 델타 -124.6%p [위험]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "034020": {
    "name": "두산에너빌리티",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 50500,
+    "date": "20261207",
+    "close": 49950,
     "series": null,
-    "ma4": 45500.0,
-    "ma13": 63230.8,
-    "ma26": 71834.6,
-    "ma52": 85719.2,
+    "ma4": 46025.0,
+    "ma13": 60011.5,
+    "ma26": 70136.5,
+    "ma52": 85127.9,
     "aligned": false,
     "since": "20260601",
     "cycle_weeks": null,
@@ -422,9 +471,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -61.0,
-    "off_high_pct": -63.7,
-    "val13_eok": 8368.3
+    "off_peak_pct": -61.5,
+    "off_high_pct": -64.1,
+    "val13_eok": 7003.0,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": -25.0,
@@ -434,7 +485,8 @@
     "accel": true,
     "desc": "2026 3Q누적 YoY +90.6% vs 2025 연간 -25.0% → 델타 +115.6%p [강한 가속]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "035420": {
    "name": "NAVER",
@@ -472,13 +524,13 @@
    "name": "주성엔지니어링",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 157600,
+    "date": "20261207",
+    "close": 146800,
     "series": null,
-    "ma4": 158025.0,
-    "ma13": 188369.2,
-    "ma26": 180988.5,
-    "ma52": 130816.3,
+    "ma4": 150850.0,
+    "ma13": 183353.8,
+    "ma26": 177634.6,
+    "ma52": 133040.4,
     "aligned": false,
     "since": "20261102",
     "cycle_weeks": null,
@@ -486,9 +538,19 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -41.1,
-    "off_high_pct": -44.5,
-    "val13_eok": 14392.6
+    "off_peak_pct": -45.1,
+    "off_high_pct": -48.3,
+    "val13_eok": 12866.8,
+    "pre": {
+     "pair": "4-13",
+     "gap_pct": -17.73,
+     "speed_pp": -1.32,
+     "eta_weeks": null,
+     "above_ma4": false,
+     "prep_next": 52,
+     "surge9_pct": -45.1
+    },
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": -67.8,
@@ -499,19 +561,20 @@
     "desc": "2026 3Q누적 YoY +426.4% vs 2025 연간 -67.8% → 델타 +494.2%p [강한 가속]"
    },
    "watch_note": null,
-   "judged_date": "20260904"
+   "judged_date": "20260904",
+   "presignal": null
   },
   "042660": {
    "name": "한화오션",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 49250,
+    "date": "20261207",
+    "close": 49400,
     "series": null,
-    "ma4": 46087.5,
-    "ma13": 61607.7,
-    "ma26": 78180.8,
-    "ma52": 103175.0,
+    "ma4": 46225.0,
+    "ma13": 58784.6,
+    "ma26": 75726.9,
+    "ma52": 101921.2,
     "aligned": false,
     "since": "20260316",
     "cycle_weeks": null,
@@ -519,9 +582,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -67.1,
-    "off_high_pct": -68.2,
-    "val13_eok": 3624.8
+    "off_peak_pct": -67.0,
+    "off_high_pct": -68.1,
+    "val13_eok": 3397.6,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 390.8,
@@ -531,19 +596,20 @@
     "accel": false,
     "desc": "2026 3Q누적 YoY +67.6% vs 2025 연간 +390.8% → 델타 -323.2%p [위험]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "042700": {
    "name": "한미반도체",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 170200,
+    "date": "20261207",
+    "close": 167500,
     "series": null,
-    "ma4": 166725.0,
-    "ma13": 204730.8,
-    "ma26": 221953.8,
-    "ma52": 236700.0,
+    "ma4": 162900.0,
+    "ma13": 199761.5,
+    "ma26": 214469.2,
+    "ma52": 237588.5,
     "aligned": false,
     "since": "20260608",
     "cycle_weeks": null,
@@ -551,9 +617,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -56.4,
-    "off_high_pct": -60.0,
-    "val13_eok": 6559.5
+    "off_peak_pct": -57.1,
+    "off_high_pct": -60.7,
+    "val13_eok": 5574.1,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": -1.6,
@@ -563,19 +631,20 @@
     "accel": true,
     "desc": "2026 3Q누적 YoY +33.9% vs 2025 연간 -1.6% → 델타 +35.5%p [추세 유지]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "051600": {
    "name": "한전KPS",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 34950,
+    "date": "20261207",
+    "close": 35700,
     "series": null,
     "ma4": 34762.5,
-    "ma13": 41096.2,
-    "ma26": 44184.6,
-    "ma52": 50550.0,
+    "ma13": 40034.6,
+    "ma26": 43092.3,
+    "ma52": 50182.7,
     "aligned": false,
     "since": "20260518",
     "cycle_weeks": null,
@@ -583,9 +652,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -45.3,
-    "off_high_pct": -49.3,
-    "val13_eok": 246.8
+    "off_peak_pct": -44.1,
+    "off_high_pct": -48.3,
+    "val13_eok": 218.2,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": -33.1,
@@ -595,29 +666,32 @@
     "accel": false,
     "desc": "2026 3Q누적 YoY -75.4% vs 2025 연간 -33.1% → 델타 -42.3%p [위험]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "052690": {
    "name": "한전기술",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 77700,
+    "date": "20261207",
+    "close": 77800,
     "series": null,
-    "ma4": 69675.0,
-    "ma13": 99969.2,
-    "ma26": 103388.5,
-    "ma52": 124603.8,
+    "ma4": 70625.0,
+    "ma13": 94138.5,
+    "ma26": 100500.0,
+    "ma52": 124071.2,
     "aligned": false,
     "since": "20260518",
     "cycle_weeks": null,
     "prep_weeks": null,
     "dc_4_13": true,
     "dc_4_26": true,
-    "vol_dc_13_26": false,
+    "vol_dc_13_26": true,
     "off_peak_pct": -60.1,
-    "off_high_pct": -60.8,
-    "val13_eok": 2041.4
+    "off_high_pct": -60.7,
+    "val13_eok": 1400.6,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": -50.0,
@@ -627,19 +701,20 @@
     "accel": true,
     "desc": "2026 3Q누적 YoY -32.2% vs 2025 연간 -50.0% → 델타 +17.8%p [추세 유지]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "055550": {
    "name": "신한지주",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 87700,
+    "date": "20261207",
+    "close": 89000,
     "series": null,
-    "ma4": 86900.0,
-    "ma13": 95538.5,
-    "ma26": 100196.2,
-    "ma52": 95963.5,
+    "ma4": 86575.0,
+    "ma13": 93661.5,
+    "ma26": 99769.2,
+    "ma52": 96171.2,
     "aligned": false,
     "since": "20261006",
     "cycle_weeks": null,
@@ -647,9 +722,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -22.3,
-    "off_high_pct": -24.7,
-    "val13_eok": 4481.0
+    "off_peak_pct": -21.2,
+    "off_high_pct": -23.6,
+    "val13_eok": 4121.0,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": null,
    "entry_date": "20250728",
@@ -665,29 +742,32 @@
    "warned_mdd": false,
    "warned_triple": false,
    "judged_date": "20260728",
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "062040": {
    "name": "산일전기",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 137800,
+    "date": "20261207",
+    "close": 136700,
     "series": null,
-    "ma4": 118350.0,
-    "ma13": 165300.0,
-    "ma26": 177838.5,
-    "ma52": 178294.2,
+    "ma4": 119750.0,
+    "ma13": 160246.2,
+    "ma26": 174046.2,
+    "ma52": 177907.7,
     "aligned": false,
     "since": "20260622",
     "cycle_weeks": null,
     "prep_weeks": null,
     "dc_4_13": true,
     "dc_4_26": true,
-    "vol_dc_13_26": false,
-    "off_peak_pct": -58.4,
-    "off_high_pct": -59.6,
-    "val13_eok": 2314.0
+    "vol_dc_13_26": true,
+    "off_peak_pct": -58.7,
+    "off_high_pct": -59.9,
+    "val13_eok": 2068.1,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 63.5,
@@ -697,19 +777,20 @@
     "accel": false,
     "desc": "2026 3Q누적 YoY +4.6% vs 2025 연간 +63.5% → 델타 -58.9%p [위험]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "064350": {
    "name": "현대로템",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
+    "date": "20261207",
     "close": 70300,
     "series": null,
-    "ma4": 66475.0,
-    "ma13": 90592.3,
-    "ma26": 126280.8,
-    "ma52": 167392.3,
+    "ma4": 65975.0,
+    "ma13": 86376.9,
+    "ma26": 120926.9,
+    "ma52": 165140.4,
     "aligned": false,
     "since": "20260526",
     "cycle_weeks": null,
@@ -719,7 +800,9 @@
     "vol_dc_13_26": true,
     "off_peak_pct": -73.8,
     "off_high_pct": -75.1,
-    "val13_eok": 1780.3
+    "val13_eok": 1632.0,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 120.3,
@@ -729,7 +812,8 @@
     "accel": false,
     "desc": "2026 3Q누적 YoY -11.0% vs 2025 연간 +120.3% → 델타 -131.3%p [위험]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "068270": {
    "name": "셀트리온",
@@ -767,13 +851,13 @@
    "name": "비에이치아이",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 38200,
+    "date": "20261207",
+    "close": 37850,
     "series": null,
-    "ma4": 36725.0,
-    "ma13": 47811.5,
-    "ma26": 51363.5,
-    "ma52": 65760.6,
+    "ma4": 36437.5,
+    "ma13": 45407.7,
+    "ma26": 49692.3,
+    "ma52": 65240.4,
     "aligned": false,
     "since": "20260511",
     "cycle_weeks": null,
@@ -781,9 +865,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -65.1,
-    "off_high_pct": -66.5,
-    "val13_eok": 728.1
+    "off_peak_pct": -65.4,
+    "off_high_pct": -66.9,
+    "val13_eok": 541.0,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 244.3,
@@ -793,19 +879,20 @@
     "accel": false,
     "desc": "2026 3Q누적 YoY +119.7% vs 2025 연간 +244.3% → 델타 -124.6%p [위험]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "089030": {
    "name": "테크윙",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 36250,
+    "date": "20261207",
+    "close": 33950,
     "series": null,
-    "ma4": 35900.0,
-    "ma13": 41630.8,
-    "ma26": 45498.1,
-    "ma52": 48332.7,
+    "ma4": 34575.0,
+    "ma13": 40626.9,
+    "ma26": 44267.3,
+    "ma52": 48137.5,
     "aligned": false,
     "since": "20260706",
     "cycle_weeks": null,
@@ -813,9 +900,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -44.5,
-    "off_high_pct": -51.0,
-    "val13_eok": 1226.4
+    "off_peak_pct": -48.0,
+    "off_high_pct": -54.1,
+    "val13_eok": 1076.7,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": -32.4,
@@ -825,29 +914,353 @@
     "accel": true,
     "desc": "2026 3Q누적 YoY +155.2% vs 2025 연간 -32.4% → 델타 +187.6%p [강한 가속]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "090430": {
    "name": "아모레퍼시픽",
-   "status": "관찰",
+   "status": "후보",
    "metrics": {
-    "date": "20261130",
-    "close": 139300,
-    "series": null,
-    "ma4": 136850.0,
-    "ma13": 136369.2,
-    "ma26": 131250.0,
-    "ma52": 131475.0,
-    "aligned": false,
-    "since": "20260323",
-    "cycle_weeks": null,
-    "prep_weeks": null,
+    "date": "20261207",
+    "close": 142400,
+    "series": [
+     {
+      "d": "20261207",
+      "c": 142400,
+      "m4": 141225.0,
+      "m13": 136615.4,
+      "m26": 132469.2,
+      "m52": 131896.2
+     },
+     {
+      "d": "20261130",
+      "c": 140600,
+      "m4": 137175.0,
+      "m13": 136469.2,
+      "m26": 131300.0,
+      "m52": 131500.0
+     },
+     {
+      "d": "20261123",
+      "c": 142500,
+      "m4": 135350.0,
+      "m13": 136676.9,
+      "m26": 130026.9,
+      "m52": 131186.5
+     },
+     {
+      "d": "20261116",
+      "c": 139400,
+      "m4": 132000.0,
+      "m13": 137300.0,
+      "m26": 128973.1,
+      "m52": 130836.5
+     },
+     {
+      "d": "20261109",
+      "c": 126200,
+      "m4": 129350.0,
+      "m13": 137192.3,
+      "m26": 128226.9,
+      "m52": 130740.4
+     },
+     {
+      "d": "20261102",
+      "c": 133300,
+      "m4": 132600.0,
+      "m13": 137923.1,
+      "m26": 128065.4,
+      "m52": 130763.5
+     },
+     {
+      "d": "20261026",
+      "c": 129100,
+      "m4": 133250.0,
+      "m13": 138576.9,
+      "m26": 127915.4,
+      "m52": 130632.7
+     },
+     {
+      "d": "20261019",
+      "c": 128800,
+      "m4": 134150.0,
+      "m13": 138646.2,
+      "m26": 128153.8,
+      "m52": 130475.0
+     },
+     {
+      "d": "20261012",
+      "c": 139200,
+      "m4": 137575.0,
+      "m13": 137815.4,
+      "m26": 128734.6,
+      "m52": 130280.8
+     },
+     {
+      "d": "20261006",
+      "c": 135900,
+      "m4": 138625.0,
+      "m13": 136676.9,
+      "m26": 128480.8,
+      "m52": 129867.3
+     },
+     {
+      "d": "20260928",
+      "c": 132700,
+      "m4": 139775.0,
+      "m13": 135692.3,
+      "m26": 128326.9,
+      "m52": 129557.7
+     },
+     {
+      "d": "20260921",
+      "c": 142500,
+      "m4": 142425.0,
+      "m13": 134807.7,
+      "m26": 128280.8,
+      "m52": 129350.0
+     },
+     {
+      "d": "20260914",
+      "c": 143400,
+      "m4": 144450.0,
+      "m13": 131307.7,
+      "m26": 128353.8,
+      "m52": 128963.5
+     },
+     {
+      "d": "20260907",
+      "c": 140500,
+      "m4": 143100.0,
+      "m13": 128323.1,
+      "m26": 128253.8,
+      "m52": 128621.2
+     },
+     {
+      "d": "20260831",
+      "c": 143300,
+      "m4": 141900.0,
+      "m13": 126130.8,
+      "m26": 127888.5,
+      "m52": 128267.3
+     },
+     {
+      "d": "20260824",
+      "c": 150600,
+      "m4": 141525.0,
+      "m13": 123376.9,
+      "m26": 127438.5,
+      "m52": 127784.6
+     },
+     {
+      "d": "20260818",
+      "c": 138000,
+      "m4": 136375.0,
+      "m13": 120646.2,
+      "m26": 127469.2,
+      "m52": 127201.9
+     },
+     {
+      "d": "20260810",
+      "c": 135700,
+      "m4": 131375.0,
+      "m13": 119261.5,
+      "m26": 128161.5,
+      "m52": 126898.1
+     },
+     {
+      "d": "20260803",
+      "c": 141800,
+      "m4": 128550.0,
+      "m13": 118207.7,
+      "m26": 129134.6,
+      "m52": 126646.2
+     },
+     {
+      "d": "20260727",
+      "c": 130000,
+      "m4": 123875.0,
+      "m13": 117253.8,
+      "m26": 128961.5,
+      "m52": 126396.2
+     },
+     {
+      "d": "20260720",
+      "c": 118000,
+      "m4": 121675.0,
+      "m13": 117661.5,
+      "m26": 129300.0,
+      "m52": 126425.0
+     },
+     {
+      "d": "20260713",
+      "c": 124400,
+      "m4": 116425.0,
+      "m13": 119653.8,
+      "m26": 129888.5,
+      "m52": 126730.8
+     },
+     {
+      "d": "20260706",
+      "c": 123100,
+      "m4": 111475.0,
+      "m13": 120284.6,
+      "m26": 129773.1,
+      "m52": 126946.2
+     },
+     {
+      "d": "20260629",
+      "c": 121200,
+      "m4": 108700.0,
+      "m13": 120961.5,
+      "m26": 129623.1,
+      "m52": 127132.7
+     },
+     {
+      "d": "20260622",
+      "c": 97000,
+      "m4": 105275.0,
+      "m13": 121753.8,
+      "m26": 129842.3,
+      "m52": 127371.2
+     },
+     {
+      "d": "20260615",
+      "c": 104600,
+      "m4": 109800.0,
+      "m13": 125400.0,
+      "m26": 130684.6,
+      "m52": 128028.8
+     },
+     {
+      "d": "20260608",
+      "c": 112000,
+      "m4": 113650.0,
+      "m13": 128184.6,
+      "m26": 131323.1,
+      "m52": 128815.4
+     },
+     {
+      "d": "20260601",
+      "c": 107500,
+      "m4": 116150.0,
+      "m13": 129646.2,
+      "m26": 131700.0,
+      "m52": 129205.8
+     },
+     {
+      "d": "20260526",
+      "c": 115100,
+      "m4": 121625.0,
+      "m13": 131500.0,
+      "m26": 132346.2,
+      "m52": 129778.8
+     },
+     {
+      "d": "20260518",
+      "c": 120000,
+      "m4": 126675.0,
+      "m13": 134292.3,
+      "m26": 132700.0,
+      "m52": 130136.5
+     },
+     {
+      "d": "20260511",
+      "c": 122000,
+      "m4": 132650.0,
+      "m13": 137061.5,
+      "m26": 133253.8,
+      "m52": 130430.8
+     },
+     {
+      "d": "20260504",
+      "c": 129400,
+      "m4": 135300.0,
+      "m13": 140061.5,
+      "m26": 133461.5,
+      "m52": 130451.9
+     },
+     {
+      "d": "20260427",
+      "c": 135300,
+      "m4": 135925.0,
+      "m13": 140669.2,
+      "m26": 133350.0,
+      "m52": 130376.9
+     },
+     {
+      "d": "20260420",
+      "c": 143900,
+      "m4": 134975.0,
+      "m13": 140938.5,
+      "m26": 132796.2,
+      "m52": 130190.4
+     },
+     {
+      "d": "20260413",
+      "c": 132600,
+      "m4": 135100.0,
+      "m13": 140123.1,
+      "m26": 131826.9,
+      "m52": 129726.9
+     },
+     {
+      "d": "20260406",
+      "c": 131900,
+      "m4": 137150.0,
+      "m13": 139261.5,
+      "m26": 131253.8,
+      "m52": 129396.2
+     },
+     {
+      "d": "20260330",
+      "c": 131500,
+      "m4": 136925.0,
+      "m13": 138284.6,
+      "m26": 130788.5,
+      "m52": 128950.0
+     },
+     {
+      "d": "20260323",
+      "c": 144400,
+      "m4": 136950.0,
+      "m13": 137930.8,
+      "m26": 130419.2,
+      "m52": 128542.3
+     },
+     {
+      "d": "20260316",
+      "c": 140800,
+      "m4": 138700.0,
+      "m13": 135969.2,
+      "m26": 129573.1,
+      "m52": 127775.0
+     },
+     {
+      "d": "20260309",
+      "c": 131000,
+      "m4": 142500.0,
+      "m13": 134461.5,
+      "m26": 128988.5,
+      "m52": 127161.5
+     }
+    ],
+    "ma4": 141225.0,
+    "ma13": 136615.4,
+    "ma26": 132469.2,
+    "ma52": 131896.2,
+    "aligned": true,
+    "since": "20261207",
+    "cycle_weeks": 0,
+    "prep_weeks": 24,
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": true,
-    "off_peak_pct": -13.5,
-    "off_high_pct": -17.6,
-    "val13_eok": 1248.0
+    "off_peak_pct": 0.0,
+    "off_high_pct": -15.7,
+    "val13_eok": 1144.5,
+    "pre": null,
+    "surge9_pct": 4.8
    },
    "delta": {
     "prev_yoy": 52.3,
@@ -857,19 +1270,21 @@
     "accel": false,
     "desc": "2026 3Q누적 YoY +25.4% vs 2025 연간 +52.3% → 델타 -26.9%p [경계]"
    },
-   "watch_note": null
+   "watch_note": "실적 미가속(2026 3Q누적 YoY +25.4% vs 2025 연간 +52.3% → 델타 -26.9%p [경계])",
+   "judged_date": "20261207",
+   "presignal": null
   },
   "103590": {
    "name": "일진전기",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 65000,
+    "date": "20261207",
+    "close": 63600,
     "series": null,
-    "ma4": 57275.0,
-    "ma13": 65019.2,
-    "ma26": 66659.6,
-    "ma52": 73624.0,
+    "ma4": 58625.0,
+    "ma13": 64334.6,
+    "ma26": 65901.9,
+    "ma52": 73656.7,
     "aligned": false,
     "since": "20260608",
     "cycle_weeks": null,
@@ -877,9 +1292,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": false,
-    "off_peak_pct": -54.9,
-    "off_high_pct": -56.1,
-    "val13_eok": 1224.2
+    "off_peak_pct": -55.9,
+    "off_high_pct": -57.0,
+    "val13_eok": 1168.2,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 89.6,
@@ -889,19 +1306,20 @@
     "accel": true,
     "desc": "2026 3Q누적 YoY +98.2% vs 2025 연간 +89.6% → 델타 +8.6%p [추세 유지]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "105560": {
    "name": "KB금융",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 149900,
+    "date": "20261207",
+    "close": 149700,
     "series": null,
-    "ma4": 151575.0,
-    "ma13": 160153.8,
-    "ma26": 164561.5,
-    "ma52": 156505.8,
+    "ma4": 149100.0,
+    "ma13": 157938.5,
+    "ma26": 164096.2,
+    "ma52": 156948.1,
     "aligned": false,
     "since": "20261006",
     "cycle_weeks": null,
@@ -909,9 +1327,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -18.7,
-    "off_high_pct": -22.9,
-    "val13_eok": 6889.9
+    "off_peak_pct": -18.8,
+    "off_high_pct": -23.0,
+    "val13_eok": 6324.3,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": null,
    "entry_date": "20260706",
@@ -927,19 +1347,20 @@
    "warned_mdd": false,
    "warned_triple": false,
    "judged_date": "20260728",
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "196170": {
    "name": "알테오젠",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 183100,
+    "date": "20261207",
+    "close": 180100,
     "series": null,
-    "ma4": 180000.0,
-    "ma13": 220192.3,
-    "ma26": 246116.6,
-    "ma52": 274492.1,
+    "ma4": 180950.0,
+    "ma13": 213423.1,
+    "ma26": 243066.4,
+    "ma52": 271546.5,
     "aligned": false,
     "since": "20251215",
     "cycle_weeks": null,
@@ -947,9 +1368,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -57.0,
-    "off_high_pct": -55.0,
-    "val13_eok": 4286.2
+    "off_peak_pct": -57.8,
+    "off_high_pct": -55.8,
+    "val13_eok": 3729.0,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 320.8,
@@ -959,7 +1382,8 @@
     "accel": false,
     "desc": "2026 3Q누적 YoY +195.8% vs 2025 연간 +320.8% → 델타 -125.0%p [위험]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "207940": {
    "name": "삼성바이오로직스",
@@ -997,13 +1421,13 @@
    "name": "실리콘투",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 29500,
+    "date": "20261207",
+    "close": 30350,
     "series": null,
-    "ma4": 26737.5,
-    "ma13": 32496.2,
-    "ma26": 35798.1,
-    "ma52": 38814.4,
+    "ma4": 28325.0,
+    "ma13": 31484.6,
+    "ma26": 35632.7,
+    "ma52": 38614.4,
     "aligned": false,
     "since": "20250811",
     "cycle_weeks": null,
@@ -1011,9 +1435,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -45.8,
-    "off_high_pct": -47.4,
-    "val13_eok": 1271.1
+    "off_peak_pct": -44.2,
+    "off_high_pct": -45.9,
+    "val13_eok": 1133.1,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 49.3,
@@ -1023,19 +1449,20 @@
     "accel": false,
     "desc": "2026 3Q누적 YoY +10.4% vs 2025 연간 +49.3% → 델타 -38.9%p [위험]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "267260": {
    "name": "HD현대일렉트릭",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 548000,
+    "date": "20261207",
+    "close": 564000,
     "series": null,
-    "ma4": 442250.0,
-    "ma13": 539230.8,
-    "ma26": 692269.2,
-    "ma52": 839153.8,
+    "ma4": 474250.0,
+    "ma13": 523615.4,
+    "ma26": 669730.8,
+    "ma52": 832961.5,
     "aligned": false,
     "since": "20260608",
     "cycle_weeks": null,
@@ -1043,9 +1470,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -60.9,
-    "off_high_pct": -61.7,
-    "val13_eok": 4162.5
+    "off_peak_pct": -59.8,
+    "off_high_pct": -60.6,
+    "val13_eok": 3961.4,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 48.8,
@@ -1055,19 +1484,20 @@
     "accel": false,
     "desc": "2026 3Q누적 YoY +15.1% vs 2025 연간 +48.8% → 델타 -33.7%p [위험]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "277810": {
    "name": "레인보우로보틱스",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 513000,
+    "date": "20261207",
+    "close": 522000,
     "series": null,
-    "ma4": 453875.0,
-    "ma13": 414461.5,
-    "ma26": 446596.2,
-    "ma52": 541538.5,
+    "ma4": 493250.0,
+    "ma13": 421000.0,
+    "ma26": 442634.6,
+    "ma52": 542346.2,
     "aligned": false,
     "since": "20260615",
     "cycle_weeks": null,
@@ -1075,24 +1505,27 @@
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": true,
-    "off_peak_pct": -36.7,
-    "off_high_pct": -47.6,
-    "val13_eok": 2424.6
+    "off_peak_pct": -35.6,
+    "off_high_pct": -46.7,
+    "val13_eok": 2343.1,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": null,
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "278470": {
    "name": "에이피알",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 306500,
+    "date": "20261207",
+    "close": 302000,
     "series": null,
-    "ma4": 269375.0,
-    "ma13": 311461.5,
-    "ma26": 347365.4,
-    "ma52": 336394.2,
+    "ma4": 286125.0,
+    "ma13": 306153.8,
+    "ma26": 343865.4,
+    "ma52": 337461.5,
     "aligned": false,
     "since": "20260831",
     "cycle_weeks": null,
@@ -1100,9 +1533,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": false,
-    "off_peak_pct": -33.6,
-    "off_high_pct": -35.5,
-    "val13_eok": 4934.8
+    "off_peak_pct": -34.6,
+    "off_high_pct": -36.4,
+    "val13_eok": 4551.5,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 197.9,
@@ -1113,19 +1548,20 @@
     "desc": "2026 3Q누적 YoY +68.9% vs 2025 연간 +197.9% → 델타 -129.0%p [위험]"
    },
    "watch_note": null,
-   "judged_date": "20260828"
+   "judged_date": "20260828",
+   "presignal": null
   },
   "298040": {
    "name": "효성중공업",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 2217000,
+    "date": "20261207",
+    "close": 2230000,
     "series": null,
-    "ma4": 1856750.0,
-    "ma13": 2196923.1,
-    "ma26": 2593076.9,
-    "ma52": 2686423.1,
+    "ma4": 1950000.0,
+    "ma13": 2145076.9,
+    "ma26": 2547076.9,
+    "ma52": 2690615.4,
     "aligned": false,
     "since": "20260622",
     "cycle_weeks": null,
@@ -1133,9 +1569,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -49.6,
-    "off_high_pct": -53.2,
-    "val13_eok": 5378.0
+    "off_peak_pct": -49.3,
+    "off_high_pct": -53.0,
+    "val13_eok": 5101.8,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 106.1,
@@ -1145,19 +1583,20 @@
     "accel": false,
     "desc": "2026 3Q누적 YoY +10.8% vs 2025 연간 +106.1% → 델타 -95.3%p [위험]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "329180": {
    "name": "HD현대중공업",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 255000,
+    "date": "20261207",
+    "close": 253000,
     "series": null,
-    "ma4": 255875.0,
-    "ma13": 338961.5,
-    "ma26": 430057.7,
-    "ma52": 507336.5,
+    "ma4": 251000.0,
+    "ma13": 321461.5,
+    "ma26": 414730.8,
+    "ma52": 501153.8,
     "aligned": false,
     "since": "20260629",
     "cycle_weeks": null,
@@ -1165,9 +1604,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -63.4,
-    "off_high_pct": -66.7,
-    "val13_eok": 4634.0
+    "off_peak_pct": -63.6,
+    "off_high_pct": -66.9,
+    "val13_eok": 3866.9,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 188.9,
@@ -1177,19 +1618,20 @@
     "accel": false,
     "desc": "2026 3Q누적 YoY +61.4% vs 2025 연간 +188.9% → 델타 -127.5%p [위험]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "402340": {
    "name": "SK스퀘어",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 802000,
+    "date": "20261207",
+    "close": 767000,
     "series": null,
-    "ma4": 732000.0,
-    "ma13": 898153.8,
-    "ma26": 1083692.3,
-    "ma52": 867317.3,
+    "ma4": 731000.0,
+    "ma13": 872692.3,
+    "ma26": 1060615.4,
+    "ma52": 875971.2,
     "aligned": false,
     "since": "20260727",
     "cycle_weeks": null,
@@ -1197,9 +1639,11 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -54.9,
-    "off_high_pct": -63.4,
-    "val13_eok": 26586.6
+    "off_peak_pct": -56.9,
+    "off_high_pct": -65.0,
+    "val13_eok": 24716.8,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": 124.4,
@@ -1209,19 +1653,20 @@
     "accel": true,
     "desc": "2026 3Q누적 YoY +200.2% vs 2025 연간 +124.4% → 델타 +75.8%p [강한 가속]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "403870": {
    "name": "HPSP",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 41600,
+    "date": "20261207",
+    "close": 40750,
     "series": null,
-    "ma4": 40250.0,
-    "ma13": 48580.8,
-    "ma26": 47676.9,
-    "ma52": 45647.1,
+    "ma4": 40225.0,
+    "ma13": 47603.8,
+    "ma26": 46488.5,
+    "ma52": 45861.5,
     "aligned": false,
     "since": "20261102",
     "cycle_weeks": null,
@@ -1229,9 +1674,19 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -2.3,
-    "off_high_pct": -54.8,
-    "val13_eok": 4787.7
+    "off_peak_pct": -4.3,
+    "off_high_pct": -55.7,
+    "val13_eok": 4119.2,
+    "pre": {
+     "pair": "4-13",
+     "gap_pct": -15.5,
+     "speed_pp": 1.71,
+     "eta_weeks": 9.09,
+     "above_ma4": true,
+     "prep_next": 20,
+     "surge9_pct": -36.9
+    },
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": -4.3,
@@ -1242,7 +1697,8 @@
     "desc": "2026 3Q누적 YoY +84.3% vs 2025 연간 -4.3% → 델타 +88.6%p [강한 가속]"
    },
    "watch_note": null,
-   "judged_date": "20261026"
+   "judged_date": "20261026",
+   "presignal": null
   },
   "413630": {
    "name": "씨피시스템",
@@ -1279,13 +1735,13 @@
    "name": "두산로보틱스",
    "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 56500,
+    "date": "20261207",
+    "close": 55600,
     "series": null,
-    "ma4": 52625.0,
-    "ma13": 60323.1,
-    "ma26": 69023.1,
-    "ma52": 83326.9,
+    "ma4": 53400.0,
+    "ma13": 59053.8,
+    "ma26": 66892.3,
+    "ma52": 82769.2,
     "aligned": false,
     "since": "20260629",
     "cycle_weeks": null,
@@ -1293,12 +1749,15 @@
     "dc_4_13": true,
     "dc_4_26": true,
     "vol_dc_13_26": true,
-    "off_peak_pct": -59.7,
-    "off_high_pct": -66.8,
-    "val13_eok": 915.1
+    "off_peak_pct": -60.4,
+    "off_high_pct": -67.3,
+    "val13_eok": 830.1,
+    "pre": null,
+    "surge9_pct": null
    },
    "delta": null,
-   "watch_note": null
+   "watch_note": null,
+   "presignal": null
   },
   "475150": {
    "name": "SK이터닉스",
@@ -2167,16 +2626,24 @@
    "name": "삼성E&A",
    "status": "주도주",
    "metrics": {
-    "date": "20261130",
-    "close": 67100,
+    "date": "20261207",
+    "close": 67700,
     "series": [
      {
+      "d": "20261207",
+      "c": 67700,
+      "m4": 63200.0,
+      "m13": 57257.7,
+      "m26": 51828.8,
+      "m52": 45436.5
+     },
+     {
       "d": "20261130",
-      "c": 67100,
-      "m4": 63700.0,
-      "m13": 56042.3,
-      "m26": 51090.4,
-      "m52": 44640.4
+      "c": 66200,
+      "m4": 63475.0,
+      "m13": 55973.1,
+      "m26": 51055.8,
+      "m52": 44623.1
      },
      {
       "d": "20261123",
@@ -2481,30 +2948,24 @@
       "m13": 29584.6,
       "m26": 28142.3,
       "m52": 25654.2
-     },
-     {
-      "d": "20260303",
-      "c": 33450,
-      "m4": 34837.5,
-      "m13": 29015.4,
-      "m26": 27973.1,
-      "m52": 25383.8
      }
     ],
-    "ma4": 63700.0,
-    "ma13": 56042.3,
-    "ma26": 51090.4,
-    "ma52": 44640.4,
+    "ma4": 63200.0,
+    "ma13": 57257.7,
+    "ma26": 51828.8,
+    "ma52": 45436.5,
     "aligned": true,
     "since": "20261026",
-    "cycle_weeks": 5,
+    "cycle_weeks": 6,
     "prep_weeks": 43,
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": false,
-    "off_peak_pct": -2.5,
-    "off_high_pct": -4.6,
-    "val13_eok": 6927.6
+    "off_peak_pct": -1.6,
+    "off_high_pct": -3.7,
+    "val13_eok": 6651.6,
+    "pre": null,
+    "surge9_pct": 26.6
    },
    "delta": {
     "prev_yoy": -18.5,
@@ -2520,7 +2981,7 @@
    "judged_date": "20261026",
    "exit_date": null,
    "exit_reason": null,
-   "cycle_weeks": 5,
+   "cycle_weeks": 6,
    "warned_52w": false,
    "warned_104w": false,
    "warned_dc413": false,
@@ -2595,25 +3056,348 @@
   },
   "064400": {
    "name": "LG씨엔에스",
-   "status": "관찰",
+   "status": "주도주",
    "metrics": {
-    "date": "20261130",
-    "close": 84800,
-    "series": null,
-    "ma4": 76775.0,
-    "ma13": 72515.4,
-    "ma26": 73373.1,
-    "ma52": 72578.8,
-    "aligned": false,
-    "since": "20260706",
-    "cycle_weeks": null,
-    "prep_weeks": null,
+    "date": "20261207",
+    "close": 86800,
+    "series": [
+     {
+      "d": "20261207",
+      "c": 86800,
+      "m4": 78900.0,
+      "m13": 73676.9,
+      "m26": 73150.0,
+      "m52": 72934.6
+     },
+     {
+      "d": "20261130",
+      "c": 85000,
+      "m4": 76825.0,
+      "m13": 72530.8,
+      "m26": 73380.8,
+      "m52": 72582.7
+     },
+     {
+      "d": "20261123",
+      "c": 72000,
+      "m4": 74100.0,
+      "m13": 71692.3,
+      "m26": 74630.8,
+      "m52": 72240.4
+     },
+     {
+      "d": "20261116",
+      "c": 71800,
+      "m4": 74150.0,
+      "m13": 71984.6,
+      "m26": 76238.5,
+      "m52": 71971.2
+     },
+     {
+      "d": "20261109",
+      "c": 78500,
+      "m4": 74400.0,
+      "m13": 71969.2,
+      "m26": 76676.9,
+      "m52": 71688.5
+     },
+     {
+      "d": "20261102",
+      "c": 74100,
+      "m4": 71075.0,
+      "m13": 72076.9,
+      "m26": 76988.5,
+      "m52": 71269.2
+     },
+     {
+      "d": "20261026",
+      "c": 72200,
+      "m4": 69425.0,
+      "m13": 71961.5,
+      "m26": 76869.2,
+      "m52": 70909.6
+     },
+     {
+      "d": "20261019",
+      "c": 72800,
+      "m4": 69350.0,
+      "m13": 71215.4,
+      "m26": 76592.3,
+      "m52": 70796.2
+     },
+     {
+      "d": "20261012",
+      "c": 65200,
+      "m4": 68500.0,
+      "m13": 70576.9,
+      "m26": 76357.7,
+      "m52": 70596.2
+     },
+     {
+      "d": "20261006",
+      "c": 67500,
+      "m4": 69850.0,
+      "m13": 70561.5,
+      "m26": 76400.0,
+      "m52": 70540.4
+     },
+     {
+      "d": "20260928",
+      "c": 71900,
+      "m4": 70950.0,
+      "m13": 70838.5,
+      "m26": 76238.5,
+      "m52": 70517.3
+     },
+     {
+      "d": "20260921",
+      "c": 69400,
+      "m4": 71500.0,
+      "m13": 71015.4,
+      "m26": 75688.5,
+      "m52": 70376.9
+     },
+     {
+      "d": "20260914",
+      "c": 70600,
+      "m4": 73100.0,
+      "m13": 71453.8,
+      "m26": 75369.2,
+      "m52": 70282.7
+     },
+     {
+      "d": "20260907",
+      "c": 71900,
+      "m4": 73350.0,
+      "m13": 72623.1,
+      "m26": 75253.8,
+      "m52": 70296.2
+     },
+     {
+      "d": "20260831",
+      "c": 74100,
+      "m4": 75350.0,
+      "m13": 74230.8,
+      "m26": 75100.0,
+      "m52": 70303.8
+     },
+     {
+      "d": "20260824",
+      "c": 75800,
+      "m4": 74975.0,
+      "m13": 77569.2,
+      "m26": 74746.2,
+      "m52": 70182.7
+     },
+     {
+      "d": "20260818",
+      "c": 71600,
+      "m4": 71650.0,
+      "m13": 80492.3,
+      "m26": 74696.2,
+      "m52": 70032.7
+     },
+     {
+      "d": "20260810",
+      "c": 79900,
+      "m4": 69875.0,
+      "m13": 81384.6,
+      "m26": 74696.2,
+      "m52": 69948.1
+     },
+     {
+      "d": "20260803",
+      "c": 72600,
+      "m4": 66150.0,
+      "m13": 81900.0,
+      "m26": 74357.7,
+      "m52": 69800.0
+     },
+     {
+      "d": "20260727",
+      "c": 62500,
+      "m4": 65775.0,
+      "m13": 81776.9,
+      "m26": 74161.5,
+      "m52": 69730.8
+     },
+     {
+      "d": "20260720",
+      "c": 64500,
+      "m4": 68700.0,
+      "m13": 81969.2,
+      "m26": 74438.5,
+      "m52": 69853.8
+     },
+     {
+      "d": "20260713",
+      "c": 65000,
+      "m4": 71350.0,
+      "m13": 82138.5,
+      "m26": 74792.3,
+      "m52": 69992.3
+     },
+     {
+      "d": "20260706",
+      "c": 71100,
+      "m4": 76550.0,
+      "m13": 82238.5,
+      "m26": 74907.7,
+      "m52": 70182.7
+     },
+     {
+      "d": "20260629",
+      "c": 74200,
+      "m4": 81975.0,
+      "m13": 81638.5,
+      "m26": 74484.6,
+      "m52": 70388.5
+     },
+     {
+      "d": "20260622",
+      "c": 75100,
+      "m4": 92800.0,
+      "m13": 80361.5,
+      "m26": 74038.5,
+      "m52": 70498.1
+     },
+     {
+      "d": "20260615",
+      "c": 85800,
+      "m4": 102475.0,
+      "m13": 79284.6,
+      "m26": 73538.5,
+      "m52": 70678.8
+     },
+     {
+      "d": "20260608",
+      "c": 92800,
+      "m4": 101825.0,
+      "m13": 77884.6,
+      "m26": 72719.2,
+      "m52": 70748.1
+     },
+     {
+      "d": "20260601",
+      "c": 117500,
+      "m4": 100275.0,
+      "m13": 75969.2,
+      "m26": 71784.6,
+      "m52": 70192.3
+     },
+     {
+      "d": "20260526",
+      "c": 113800,
+      "m4": 88650.0,
+      "m13": 71923.1,
+      "m26": 69850.0,
+      "m52": 68923.1
+     },
+     {
+      "d": "20260518",
+      "c": 83200,
+      "m4": 76450.0,
+      "m13": 68900.0,
+      "m26": 67703.8,
+      "m52": 67700.0
+     },
+     {
+      "d": "20260511",
+      "c": 86600,
+      "m4": 72325.0,
+      "m13": 68007.7,
+      "m26": 66700.0,
+      "m52": 67094.2
+     },
+     {
+      "d": "20260504",
+      "c": 71000,
+      "m4": 67250.0,
+      "m13": 66815.4,
+      "m26": 65550.0,
+      "m52": 66488.5
+     },
+     {
+      "d": "20260427",
+      "c": 65000,
+      "m4": 65325.0,
+      "m13": 66546.2,
+      "m26": 64950.0,
+      "m52": 66176.9
+     },
+     {
+      "d": "20260420",
+      "c": 66700,
+      "m4": 63475.0,
+      "m13": 66907.7,
+      "m26": 65000.0,
+      "m52": 65934.6
+     },
+     {
+      "d": "20260413",
+      "c": 66300,
+      "m4": 62075.0,
+      "m13": 67446.2,
+      "m26": 64834.6,
+      "m52": 65665.4
+     },
+     {
+      "d": "20260406",
+      "c": 63300,
+      "m4": 62400.0,
+      "m13": 67576.9,
+      "m26": 64680.8,
+      "m52": 65390.4
+     },
+     {
+      "d": "20260330",
+      "c": 57600,
+      "m4": 63550.0,
+      "m13": 67330.8,
+      "m26": 64796.2,
+      "m52": 65111.5
+     },
+     {
+      "d": "20260323",
+      "c": 61100,
+      "m4": 65375.0,
+      "m13": 67715.4,
+      "m26": 65065.4,
+      "m52": 64965.4
+     },
+     {
+      "d": "20260316",
+      "c": 67600,
+      "m4": 68725.0,
+      "m13": 67792.3,
+      "m26": 65196.2,
+      "m52": 64748.1
+     },
+     {
+      "d": "20260309",
+      "c": 67900,
+      "m4": 69725.0,
+      "m13": 67553.8,
+      "m26": 65338.5,
+      "m52": 64451.9
+     }
+    ],
+    "ma4": 78900.0,
+    "ma13": 73676.9,
+    "ma26": 73150.0,
+    "ma52": 72934.6,
+    "aligned": true,
+    "since": "20261207",
+    "cycle_weeks": 0,
+    "prep_weeks": 36,
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": true,
-    "off_peak_pct": -27.8,
-    "off_high_pct": -44.7,
-    "val13_eok": 3290.7
+    "off_peak_pct": 0.0,
+    "off_high_pct": -43.4,
+    "val13_eok": 3520.0,
+    "pre": null,
+    "surge9_pct": 28.6
    },
    "delta": {
     "prev_yoy": 7.6,
@@ -2623,7 +3407,22 @@
     "accel": true,
     "desc": "2026 3Q누적 YoY +15.0% vs 2025 연간 +7.6% → 델타 +7.4%p [추세 유지]"
    },
-   "watch_note": null
+   "watch_note": null,
+   "entry_date": "20261207",
+   "entry_reason": "주봉 4>13>26>52주선 정배열 형성(2026-12-07) — 4주 79,300 > 13주 73,800 > 26주 73,211 > 52주 72,965 · 준비기간 36주 · 실적 2026 3Q누적 YoY +15.0% vs 2025 연간 +7.6% → 델타 +7.4%p [추세 유지]",
+   "judged_date": "20261207",
+   "exit_date": null,
+   "exit_reason": null,
+   "cycle_weeks": 0,
+   "warned_52w": false,
+   "warned_104w": false,
+   "warned_dc413": false,
+   "warned_voldc": true,
+   "warned_delta": false,
+   "warned_mdd": false,
+   "warned_triple": false,
+   "presignal": null,
+   "warned_surge": false
   },
   "067290": {
    "name": "JW신약",
@@ -2799,336 +3598,15 @@
   },
   "396300": {
    "name": "HT로보틱스",
-   "status": "후보",
+   "status": "관찰",
    "metrics": {
-    "date": "20261130",
-    "close": 6250,
-    "series": [
-     {
-      "d": "20261130",
-      "c": 6250,
-      "m4": 6387.5,
-      "m13": 6644.2,
-      "m26": 5318.7,
-      "m52": 4727.5
-     },
-     {
-      "d": "20261123",
-      "c": 6650,
-      "m4": 6495.0,
-      "m13": 6599.6,
-      "m26": 5281.3,
-      "m52": 4657.8
-     },
-     {
-      "d": "20261116",
-      "c": 5970,
-      "m4": 6930.0,
-      "m13": 6432.7,
-      "m26": 5224.8,
-      "m52": 4581.5
-     },
-     {
-      "d": "20261109",
-      "c": 6680,
-      "m4": 7740.0,
-      "m13": 6305.8,
-      "m26": 5231.7,
-      "m52": 4515.3
-     },
-     {
-      "d": "20261102",
-      "c": 6680,
-      "m4": 8322.5,
-      "m13": 6163.1,
-      "m26": 5216.3,
-      "m52": 4440.7
-     },
-     {
-      "d": "20261026",
-      "c": 8390,
-      "m4": 8137.5,
-      "m13": 5961.2,
-      "m26": 5224.8,
-      "m52": 4368.8
-     },
-     {
-      "d": "20261019",
-      "c": 9210,
-      "m4": 7577.5,
-      "m13": 5619.2,
-      "m26": 5129.0,
-      "m52": 4271.0
-     },
-     {
-      "d": "20261012",
-      "c": 9010,
-      "m4": 6777.5,
-      "m13": 5168.5,
-      "m26": 4938.7,
-      "m52": 4164.5
-     },
-     {
-      "d": "20261006",
-      "c": 5940,
-      "m4": 5690.0,
-      "m13": 4704.2,
-      "m26": 4749.4,
-      "m52": 4055.8
-     },
-     {
-      "d": "20260928",
-      "c": 6150,
-      "m4": 5398.8,
-      "m13": 4493.1,
-      "m26": 4676.5,
-      "m52": 3994.9
-     },
-     {
-      "d": "20260921",
-      "c": 6010,
-      "m4": 5278.8,
-      "m13": 4273.8,
-      "m26": 4575.0,
-      "m52": 3929.9
-     },
-     {
-      "d": "20260914",
-      "c": 4660,
-      "m4": 4896.2,
-      "m13": 4055.4,
-      "m26": 4479.0,
-      "m52": 3868.3
-     },
-     {
-      "d": "20260907",
-      "c": 4775,
-      "m4": 4811.2,
-      "m13": 4016.2,
-      "m26": 4446.7,
-      "m52": 3835.6
-     },
-     {
-      "d": "20260831",
-      "c": 5670,
-      "m4": 4823.8,
-      "m13": 3993.1,
-      "m26": 4409.4,
-      "m52": 3802.4
-     },
-     {
-      "d": "20260824",
-      "c": 4480,
-      "m4": 4420.0,
-      "m13": 3963.1,
-      "m26": 4343.3,
-      "m52": 3751.2
-     },
-     {
-      "d": "20260818",
-      "c": 4320,
-      "m4": 4286.2,
-      "m13": 4016.9,
-      "m26": 4338.8,
-      "m52": 3726.2
-     },
-     {
-      "d": "20260810",
-      "c": 4825,
-      "m4": 4043.8,
-      "m13": 4157.7,
-      "m26": 4341.9,
-      "m52": 3705.8
-     },
-     {
-      "d": "20260803",
-      "c": 4055,
-      "m4": 3581.2,
-      "m13": 4269.6,
-      "m26": 4336.0,
-      "m52": 3678.9
-     },
-     {
-      "d": "20260727",
-      "c": 3945,
-      "m4": 3366.2,
-      "m13": 4488.5,
-      "m26": 4362.9,
-      "m52": 3670.6
-     },
-     {
-      "d": "20260720",
-      "c": 3350,
-      "m4": 3205.0,
-      "m13": 4638.8,
-      "m26": 4385.6,
-      "m52": 3666.5
-     },
-     {
-      "d": "20260713",
-      "c": 2975,
-      "m4": 3160.0,
-      "m13": 4708.8,
-      "m26": 4382.7,
-      "m52": 3672.1
-     },
-     {
-      "d": "20260706",
-      "c": 3195,
-      "m4": 3453.8,
-      "m13": 4794.6,
-      "m26": 4368.1,
-      "m52": 3680.5
-     },
-     {
-      "d": "20260629",
-      "c": 3300,
-      "m4": 3773.8,
-      "m13": 4860.0,
-      "m26": 4333.7,
-      "m52": 3677.9
-     },
-     {
-      "d": "20260622",
-      "c": 3170,
-      "m4": 4268.8,
-      "m13": 4876.2,
-      "m26": 4300.4,
-      "m52": 3677.5
-     },
-     {
-      "d": "20260615",
-      "c": 4150,
-      "m4": 4771.2,
-      "m13": 4902.7,
-      "m26": 4269.6,
-      "m52": 3683.4
-     },
-     {
-      "d": "20260608",
-      "c": 4475,
-      "m4": 5271.2,
-      "m13": 4877.3,
-      "m26": 4205.4,
-      "m52": 3658.3
-     },
-     {
-      "d": "20260601",
-      "c": 5280,
-      "m4": 5722.5,
-      "m13": 4825.8,
-      "m26": 4136.3,
-      "m52": 3619.4
-     },
-     {
-      "d": "20260526",
-      "c": 5180,
-      "m4": 6127.5,
-      "m13": 4723.5,
-      "m26": 4034.2,
-      "m52": 3566.0
-     },
-     {
-      "d": "20260518",
-      "c": 6150,
-      "m4": 6307.5,
-      "m13": 4660.8,
-      "m26": 3938.3,
-      "m52": 3512.9
-     },
-     {
-      "d": "20260511",
-      "c": 6280,
-      "m4": 5835.0,
-      "m13": 4526.2,
-      "m26": 3798.8,
-      "m52": 3440.2
-     },
-     {
-      "d": "20260504",
-      "c": 6900,
-      "m4": 5287.5,
-      "m13": 4402.3,
-      "m26": 3665.0,
-      "m52": 3367.9
-     },
-     {
-      "d": "20260427",
-      "c": 5900,
-      "m4": 4573.8,
-      "m13": 4237.3,
-      "m26": 3512.7,
-      "m52": 3277.3
-     },
-     {
-      "d": "20260420",
-      "c": 4260,
-      "m4": 3976.2,
-      "m13": 4132.3,
-      "m26": 3412.9,
-      "m52": 3206.7
-     },
-     {
-      "d": "20260413",
-      "c": 4090,
-      "m4": 3790.0,
-      "m13": 4056.5,
-      "m26": 3390.4,
-      "m52": 3168.4
-     },
-     {
-      "d": "20260406",
-      "c": 4045,
-      "m4": 3722.5,
-      "m13": 3941.5,
-      "m26": 3362.1,
-      "m52": 3131.4
-     },
-     {
-      "d": "20260330",
-      "c": 3510,
-      "m4": 3662.5,
-      "m13": 3807.3,
-      "m26": 3313.3,
-      "m52": 3093.9
-     },
-     {
-      "d": "20260323",
-      "c": 3515,
-      "m4": 3772.5,
-      "m13": 3724.6,
-      "m26": 3284.8,
-      "m52": 3067.8
-     },
-     {
-      "d": "20260316",
-      "c": 3820,
-      "m4": 3985.0,
-      "m13": 3636.5,
-      "m26": 3257.5,
-      "m52": 3040.7
-     },
-     {
-      "d": "20260309",
-      "c": 3805,
-      "m4": 4130.0,
-      "m13": 3533.5,
-      "m26": 3224.4,
-      "m52": 3010.4
-     },
-     {
-      "d": "20260303",
-      "c": 3950,
-      "m4": 4346.2,
-      "m13": 3446.9,
-      "m26": 3195.4,
-      "m52": 2981.7
-     }
-    ],
-    "ma4": 6387.5,
-    "ma13": 6644.2,
-    "ma26": 5318.7,
-    "ma52": 4727.5,
+    "date": "20261207",
+    "close": 6110,
+    "series": null,
+    "ma4": 6237.5,
+    "ma13": 6744.6,
+    "ma26": 5380.4,
+    "ma52": 4792.9,
     "aligned": false,
     "since": "20261123",
     "cycle_weeks": null,
@@ -3136,9 +3614,19 @@
     "dc_4_13": true,
     "dc_4_26": false,
     "vol_dc_13_26": false,
-    "off_peak_pct": -32.1,
-    "off_high_pct": -46.5,
-    "val13_eok": 1902.3
+    "off_peak_pct": -33.7,
+    "off_high_pct": -47.7,
+    "val13_eok": 1888.7,
+    "pre": {
+     "pair": "4-13",
+     "gap_pct": -7.52,
+     "speed_pp": -3.58,
+     "eta_weeks": null,
+     "above_ma4": false,
+     "prep_next": 49,
+     "surge9_pct": 2.9
+    },
+    "surge9_pct": null
    },
    "delta": {
     "prev_yoy": -233.4,
@@ -3148,7 +3636,7 @@
     "accel": true,
     "desc": "2026 3Q누적 YoY +999.0% vs 2024 연간 -233.4% → 델타 +1232.4%p [강한 가속]"
    },
-   "watch_note": "준비기간 산출 불가(상장 기간·주봉 자료 부족)",
+   "watch_note": null,
    "entry_date": "20261012",
    "entry_reason": "주봉 4>13>26>52주선 정배열 형성(2026-10-12) — 4주 6,732 > 13주 5,154 > 26주 4,931 > 52주 4,161 · 준비기간 40주 · 실적 2026 반기 YoY +999.0% vs 2024 연간 -233.4% → 델타 +1232.4%p [강한 가속]",
    "judged_date": "20261207",
@@ -3161,7 +3649,8 @@
    "warned_voldc": false,
    "warned_delta": false,
    "warned_mdd": true,
-   "warned_triple": false
+   "warned_triple": false,
+   "presignal": null
   },
   "437730": {
    "name": "삼현",
@@ -4481,16 +4970,24 @@
    "name": "엑스게이트",
    "status": "주도주",
    "metrics": {
-    "date": "20261130",
-    "close": 31650,
+    "date": "20261207",
+    "close": 34000,
     "series": [
      {
+      "d": "20261207",
+      "c": 34000,
+      "m4": 23097.5,
+      "m13": 18193.8,
+      "m26": 15421.2,
+      "m52": 13111.3
+     },
+     {
       "d": "20261130",
-      "c": 31650,
-      "m4": 18002.5,
-      "m13": 16810.0,
-      "m26": 14742.7,
-      "m52": 12611.3
+      "c": 31700,
+      "m4": 18015.0,
+      "m13": 16813.8,
+      "m26": 14744.6,
+      "m52": 12612.3
      },
      {
       "d": "20261123",
@@ -4795,30 +5292,24 @@
       "m13": 7511.5,
       "m26": 7876.2,
       "m52": 7790.8
-     },
-     {
-      "d": "20260303",
-      "c": 6860,
-      "m4": 7475.0,
-      "m13": 7590.8,
-      "m26": 7882.3,
-      "m52": 7837.1
      }
     ],
-    "ma4": 18002.5,
-    "ma13": 16810.0,
-    "ma26": 14742.7,
-    "ma52": 12611.3,
+    "ma4": 23097.5,
+    "ma13": 18193.8,
+    "ma26": 15421.2,
+    "ma52": 13111.3,
     "aligned": true,
     "since": "20261130",
-    "cycle_weeks": 0,
+    "cycle_weeks": 1,
     "prep_weeks": 39,
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": false,
     "off_peak_pct": 0.0,
-    "off_high_pct": -5.8,
-    "val13_eok": 3454.9
+    "off_high_pct": -4.4,
+    "val13_eok": 3528.3,
+    "pre": null,
+    "surge9_pct": 68.7
    },
    "delta": {
     "prev_yoy": 7.7,
@@ -4834,7 +5325,7 @@
    "judged_date": "20261203",
    "exit_date": null,
    "exit_reason": null,
-   "cycle_weeks": 0,
+   "cycle_weeks": 1,
    "warned_52w": false,
    "warned_104w": false,
    "warned_dc413": false,
@@ -5399,16 +5890,24 @@
    "name": "한진칼",
    "status": "주도주",
    "metrics": {
-    "date": "20261130",
-    "close": 220500,
+    "date": "20261207",
+    "close": 214500,
     "series": [
      {
+      "d": "20261207",
+      "c": 214500,
+      "m4": 231625.0,
+      "m13": 171423.1,
+      "m26": 147588.5,
+      "m52": 134282.7
+     },
+     {
       "d": "20261130",
-      "c": 220500,
-      "m4": 228125.0,
-      "m13": 165423.1,
-      "m26": 143834.6,
-      "m52": 132669.2
+      "c": 223500,
+      "m4": 228875.0,
+      "m13": 165653.8,
+      "m26": 143950.0,
+      "m52": 132726.9
      },
      {
       "d": "20261123",
@@ -5713,30 +6212,24 @@
       "m13": 125515.4,
       "m26": 114750.0,
       "m52": 112001.9
-     },
-     {
-      "d": "20260303",
-      "c": 123700,
-      "m4": 141100.0,
-      "m13": 126900.0,
-      "m26": 114561.5,
-      "m52": 111338.5
      }
     ],
-    "ma4": 228125.0,
-    "ma13": 165423.1,
-    "ma26": 143834.6,
-    "ma52": 132669.2,
+    "ma4": 231625.0,
+    "ma13": 171423.1,
+    "ma26": 147588.5,
+    "ma52": 134282.7,
     "aligned": true,
     "since": "20261102",
-    "cycle_weeks": 4,
+    "cycle_weeks": 5,
     "prep_weeks": 50,
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": false,
-    "off_peak_pct": -12.7,
-    "off_high_pct": -24.2,
-    "val13_eok": 3007.3
+    "off_peak_pct": -15.0,
+    "off_high_pct": -26.3,
+    "val13_eok": 2979.7,
+    "pre": null,
+    "surge9_pct": 34.3
    },
    "delta": {
     "prev_yoy": -115.3,
@@ -5751,7 +6244,7 @@
    "judged_date": "20261103",
    "exit_date": null,
    "exit_reason": null,
-   "cycle_weeks": 4,
+   "cycle_weeks": 5,
    "warned_52w": false,
    "warned_104w": false,
    "warned_dc413": false,
@@ -5789,16 +6282,24 @@
    "name": "지니언스",
    "status": "주도주",
    "metrics": {
-    "date": "20261130",
-    "close": 54800,
+    "date": "20261207",
+    "close": 70700,
     "series": [
      {
+      "d": "20261207",
+      "c": 70700,
+      "m4": 50612.5,
+      "m13": 31480.0,
+      "m26": 22705.8,
+      "m52": 19467.1
+     },
+     {
       "d": "20261130",
-      "c": 54800,
-      "m4": 41612.5,
-      "m13": 27376.2,
-      "m26": 20545.4,
-      "m52": 18494.2
+      "c": 54400,
+      "m4": 41512.5,
+      "m13": 27345.4,
+      "m26": 20530.0,
+      "m52": 18486.5
      },
      {
       "d": "20261123",
@@ -6103,30 +6604,24 @@
       "m13": 17528.5,
       "m26": 19510.0,
       "m52": 19037.7
-     },
-     {
-      "d": "20260303",
-      "c": 14500,
-      "m4": 16327.5,
-      "m13": 17920.8,
-      "m26": 19769.2,
-      "m52": 18966.9
      }
     ],
-    "ma4": 41612.5,
-    "ma13": 27376.2,
-    "ma26": 20545.4,
-    "ma52": 18494.2,
+    "ma4": 50612.5,
+    "ma13": 31480.0,
+    "ma26": 22705.8,
+    "ma52": 19467.1,
     "aligned": true,
     "since": "20261109",
-    "cycle_weeks": 3,
+    "cycle_weeks": 4,
     "prep_weeks": 15,
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": false,
     "off_peak_pct": 0.0,
-    "off_high_pct": -12.2,
-    "val13_eok": 3011.0
+    "off_high_pct": 0.0,
+    "val13_eok": 3300.7,
+    "pre": null,
+    "surge9_pct": 102.4
    },
    "delta": {
     "prev_yoy": -28.8,
@@ -6141,7 +6636,7 @@
    "judged_date": "20261112",
    "exit_date": null,
    "exit_reason": null,
-   "cycle_weeks": 3,
+   "cycle_weeks": 4,
    "warned_52w": false,
    "warned_104w": false,
    "warned_dc413": false,
@@ -6154,16 +6649,24 @@
    "name": "한진칼우",
    "status": "후보",
    "metrics": {
-    "date": "20261130",
-    "close": 84100,
+    "date": "20261207",
+    "close": 83800,
     "series": [
      {
+      "d": "20261207",
+      "c": 83800,
+      "m4": 95225.0,
+      "m13": 59600.0,
+      "m26": 44400.0,
+      "m52": 40137.5
+     },
+     {
       "d": "20261130",
-      "c": 84100,
-      "m4": 101900.0,
-      "m13": 55407.7,
-      "m26": 42226.9,
-      "m52": 39255.8
+      "c": 85600,
+      "m4": 102275.0,
+      "m13": 55523.1,
+      "m26": 42284.6,
+      "m52": 39284.6
      },
      {
       "d": "20261123",
@@ -6468,30 +6971,24 @@
       "m13": 39626.9,
       "m26": 36726.9,
       "m52": 35441.3
-     },
-     {
-      "d": "20260303",
-      "c": 37100,
-      "m4": 40300.0,
-      "m13": 40019.2,
-      "m26": 36813.5,
-      "m52": 35234.6
      }
     ],
-    "ma4": 101900.0,
-    "ma13": 55407.7,
-    "ma26": 42226.9,
-    "ma52": 39255.8,
+    "ma4": 95225.0,
+    "ma13": 59600.0,
+    "ma26": 44400.0,
+    "ma52": 40137.5,
     "aligned": true,
     "since": "20261116",
-    "cycle_weeks": 2,
+    "cycle_weeks": 3,
     "prep_weeks": 16,
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": false,
-    "off_peak_pct": -24.8,
-    "off_high_pct": -45.4,
-    "val13_eok": 1315.5
+    "off_peak_pct": -25.0,
+    "off_high_pct": -45.6,
+    "val13_eok": 1328.5,
+    "pre": null,
+    "surge9_pct": 229.0
    },
    "delta": null,
    "watch_note": "실적 델타 산출 불가(DART 자료 없음·우선주 등)",
@@ -6507,7 +7004,8 @@
    "warned_voldc": false,
    "warned_delta": false,
    "warned_mdd": true,
-   "warned_triple": false
+   "warned_triple": false,
+   "presignal": null
   },
   "352820": {
    "name": "하이브",
@@ -6545,9 +7043,17 @@
    "name": "안랩",
    "status": "후보",
    "metrics": {
-    "date": "20261130",
-    "close": 166400,
+    "date": "20261207",
+    "close": 192700,
     "series": [
+     {
+      "d": "20261207",
+      "c": 192700,
+      "m4": 161175.0,
+      "m13": 110415.4,
+      "m26": 83184.6,
+      "m52": 72855.8
+     },
      {
       "d": "20261130",
       "c": 166400,
@@ -6859,30 +7365,24 @@
       "m13": 62953.8,
       "m26": 61657.7,
       "m52": 64750.0
-     },
-     {
-      "d": "20260303",
-      "c": 63100,
-      "m4": 64750.0,
-      "m13": 62984.6,
-      "m26": 61584.6,
-      "m52": 64938.5
      }
     ],
-    "ma4": 140975.0,
-    "ma13": 100153.8,
-    "ma26": 77976.9,
-    "ma52": 70382.7,
+    "ma4": 161175.0,
+    "ma13": 110415.4,
+    "ma26": 83184.6,
+    "ma52": 72855.8,
     "aligned": true,
     "since": "20261026",
-    "cycle_weeks": 5,
+    "cycle_weeks": 6,
     "prep_weeks": 13,
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": false,
-    "off_peak_pct": -4.6,
-    "off_high_pct": -18.0,
-    "val13_eok": 2762.7
+    "off_peak_pct": 0.0,
+    "off_high_pct": -5.1,
+    "val13_eok": 2958.5,
+    "pre": null,
+    "surge9_pct": 98.5
    },
    "delta": {
     "prev_yoy": 20.2,
@@ -6893,7 +7393,8 @@
     "desc": "2026 3Q누적 YoY +38.7% vs 2025 연간 +20.2% → 델타 +18.5%p [추세 유지]"
    },
    "watch_note": "준비기간 13주(<15주) — 수급 발작 의심",
-   "judged_date": "20261125"
+   "judged_date": "20261125",
+   "presignal": null
   },
   "100790": {
    "name": "미래에셋벤처투자",
@@ -6924,9 +7425,17 @@
    "name": "아이씨티케이",
    "status": "후보",
    "metrics": {
-    "date": "20261130",
-    "close": 33700,
+    "date": "20261207",
+    "close": 39500,
     "series": [
+     {
+      "d": "20261207",
+      "c": 39500,
+      "m4": 26620.0,
+      "m13": 22283.8,
+      "m26": 19279.6,
+      "m52": 19114.8
+     },
      {
       "d": "20261130",
       "c": 33700,
@@ -7238,30 +7747,24 @@
       "m13": 16276.2,
       "m26": 15985.0,
       "m52": 15227.3
-     },
-     {
-      "d": "20260303",
-      "c": 15330,
-      "m4": 16737.5,
-      "m13": 16300.8,
-      "m26": 15859.2,
-      "m52": 15192.1
      }
     ],
-    "ma4": 20930.0,
-    "ma13": 20568.5,
-    "ma26": 18668.1,
-    "ma52": 18651.3,
+    "ma4": 26620.0,
+    "ma13": 22283.8,
+    "ma26": 19279.6,
+    "ma52": 19114.8,
     "aligned": true,
     "since": "20261130",
-    "cycle_weeks": 0,
+    "cycle_weeks": 1,
     "prep_weeks": 18,
     "dc_4_13": false,
     "dc_4_26": false,
     "vol_dc_13_26": false,
     "off_peak_pct": 0.0,
-    "off_high_pct": -24.5,
-    "val13_eok": 1297.8
+    "off_high_pct": -11.5,
+    "val13_eok": 1363.0,
+    "pre": null,
+    "surge9_pct": 35.3
    },
    "delta": null,
    "watch_note": "실적 델타 산출 불가(DART 자료 없음·우선주 등)",
@@ -7277,7 +7780,494 @@
    "warned_voldc": false,
    "warned_delta": false,
    "warned_mdd": false,
-   "warned_triple": false
+   "warned_triple": false,
+   "presignal": null
+  },
+  "018260": {
+   "name": "삼성에스디에스",
+   "status": "후보",
+   "metrics": {
+    "date": "20261207",
+    "close": 266500,
+    "series": [
+     {
+      "d": "20261207",
+      "c": 266500,
+      "m4": 228875.0,
+      "m13": 218400.0,
+      "m26": 217207.7,
+      "m52": 199598.1
+     },
+     {
+      "d": "20261130",
+      "c": 238000,
+      "m4": 220875.0,
+      "m13": 215015.4,
+      "m26": 216073.1,
+      "m52": 197851.9
+     },
+     {
+      "d": "20261123",
+      "c": 201500,
+      "m4": 215875.0,
+      "m13": 215015.4,
+      "m26": 216630.8,
+      "m52": 196659.6
+     },
+     {
+      "d": "20261116",
+      "c": 209500,
+      "m4": 216250.0,
+      "m13": 218207.7,
+      "m26": 220380.8,
+      "m52": 196025.0
+     },
+     {
+      "d": "20261109",
+      "c": 234500,
+      "m4": 217250.0,
+      "m13": 219630.8,
+      "m26": 219811.5,
+      "m52": 195246.2
+     },
+     {
+      "d": "20261102",
+      "c": 218000,
+      "m4": 208600.0,
+      "m13": 220323.1,
+      "m26": 218061.5,
+      "m52": 193959.6
+     },
+     {
+      "d": "20261026",
+      "c": 203000,
+      "m4": 202925.0,
+      "m13": 220592.3,
+      "m26": 216423.1,
+      "m52": 193013.5
+     },
+     {
+      "d": "20261019",
+      "c": 213500,
+      "m4": 207050.0,
+      "m13": 220823.1,
+      "m26": 215007.7,
+      "m52": 192628.8
+     },
+     {
+      "d": "20261012",
+      "c": 199900,
+      "m4": 208800.0,
+      "m13": 220515.4,
+      "m26": 213326.9,
+      "m52": 191753.8
+     },
+     {
+      "d": "20261006",
+      "c": 195300,
+      "m4": 213700.0,
+      "m13": 220469.2,
+      "m26": 212657.7,
+      "m52": 191092.3
+     },
+     {
+      "d": "20260928",
+      "c": 219500,
+      "m4": 220500.0,
+      "m13": 220800.0,
+      "m26": 210865.4,
+      "m52": 190596.2
+     },
+     {
+      "d": "20260921",
+      "c": 220500,
+      "m4": 225125.0,
+      "m13": 218946.2,
+      "m26": 208276.9,
+      "m52": 189580.8
+     },
+     {
+      "d": "20260914",
+      "c": 219500,
+      "m4": 230750.0,
+      "m13": 216592.3,
+      "m26": 205807.7,
+      "m52": 188450.0
+     },
+     {
+      "d": "20260907",
+      "c": 222500,
+      "m4": 232875.0,
+      "m13": 216015.4,
+      "m26": 203619.2,
+      "m52": 187369.2
+     },
+     {
+      "d": "20260831",
+      "c": 238000,
+      "m4": 238125.0,
+      "m13": 217130.8,
+      "m26": 201250.0,
+      "m52": 186303.8
+     },
+     {
+      "d": "20260824",
+      "c": 243000,
+      "m4": 234000.0,
+      "m13": 218246.2,
+      "m26": 198400.0,
+      "m52": 184640.4
+     },
+     {
+      "d": "20260818",
+      "c": 228000,
+      "m4": 224750.0,
+      "m13": 222553.8,
+      "m26": 196553.8,
+      "m52": 182800.0
+     },
+     {
+      "d": "20260810",
+      "c": 243500,
+      "m4": 220125.0,
+      "m13": 219992.3,
+      "m26": 194411.5,
+      "m52": 181255.8
+     },
+     {
+      "d": "20260803",
+      "c": 221500,
+      "m4": 209075.0,
+      "m13": 215800.0,
+      "m26": 191600.0,
+      "m52": 179484.6
+     },
+     {
+      "d": "20260727",
+      "c": 206000,
+      "m4": 203600.0,
+      "m13": 212253.8,
+      "m26": 189446.2,
+      "m52": 178196.2
+     },
+     {
+      "d": "20260720",
+      "c": 209500,
+      "m4": 200950.0,
+      "m13": 209192.3,
+      "m26": 188180.8,
+      "m52": 177167.3
+     },
+     {
+      "d": "20260713",
+      "c": 199300,
+      "m4": 196050.0,
+      "m13": 206138.5,
+      "m26": 186834.6,
+      "m52": 176207.7
+     },
+     {
+      "d": "20260706",
+      "c": 199600,
+      "m4": 199225.0,
+      "m13": 204846.2,
+      "m26": 186092.3,
+      "m52": 175951.9
+     },
+     {
+      "d": "20260629",
+      "c": 195400,
+      "m4": 208575.0,
+      "m13": 200930.8,
+      "m26": 185057.7,
+      "m52": 175651.9
+     },
+     {
+      "d": "20260622",
+      "c": 189900,
+      "m4": 222850.0,
+      "m13": 197607.7,
+      "m26": 184276.9,
+      "m52": 175051.9
+     },
+     {
+      "d": "20260615",
+      "c": 212000,
+      "m4": 250125.0,
+      "m13": 195023.1,
+      "m26": 183534.6,
+      "m52": 174732.7
+     },
+     {
+      "d": "20260608",
+      "c": 237000,
+      "m4": 245800.0,
+      "m13": 191223.1,
+      "m26": 181988.5,
+      "m52": 173963.5
+     },
+     {
+      "d": "20260601",
+      "c": 252500,
+      "m4": 233800.0,
+      "m13": 185369.2,
+      "m26": 179630.8,
+      "m52": 172044.2
+     },
+     {
+      "d": "20260526",
+      "c": 299000,
+      "m4": 214525.0,
+      "m13": 178553.8,
+      "m26": 176688.5,
+      "m52": 169776.9
+     },
+     {
+      "d": "20260518",
+      "c": 194700,
+      "m4": 181325.0,
+      "m13": 170553.8,
+      "m26": 171669.2,
+      "m52": 166530.8
+     },
+     {
+      "d": "20260511",
+      "c": 189000,
+      "m4": 175100.0,
+      "m13": 168830.8,
+      "m26": 170680.8,
+      "m52": 165296.2
+     },
+     {
+      "d": "20260504",
+      "c": 175400,
+      "m4": 173475.0,
+      "m13": 167400.0,
+      "m26": 169857.7,
+      "m52": 164150.0
+     },
+     {
+      "d": "20260427",
+      "c": 166200,
+      "m4": 166800.0,
+      "m13": 166638.5,
+      "m26": 169603.8,
+      "m52": 163257.7
+     },
+     {
+      "d": "20260420",
+      "c": 169800,
+      "m4": 163300.0,
+      "m13": 167169.2,
+      "m26": 170250.0,
+      "m52": 162538.5
+     },
+     {
+      "d": "20260413",
+      "c": 182500,
+      "m4": 159925.0,
+      "m13": 167530.8,
+      "m26": 170180.8,
+      "m52": 161646.2
+     },
+     {
+      "d": "20260406",
+      "c": 148700,
+      "m4": 154950.0,
+      "m13": 167338.5,
+      "m26": 169526.9,
+      "m52": 160375.0
+     },
+     {
+      "d": "20260330",
+      "c": 152200,
+      "m4": 158000.0,
+      "m13": 169184.6,
+      "m26": 170326.9,
+      "m52": 159732.7
+     },
+     {
+      "d": "20260323",
+      "c": 156300,
+      "m4": 160925.0,
+      "m13": 170946.2,
+      "m26": 170884.6,
+      "m52": 159059.6
+     },
+     {
+      "d": "20260316",
+      "c": 162600,
+      "m4": 170600.0,
+      "m13": 172046.2,
+      "m26": 171092.3,
+      "m52": 158334.6
+     },
+     {
+      "d": "20260309",
+      "c": 160900,
+      "m4": 173025.0,
+      "m13": 172753.8,
+      "m26": 171119.2,
+      "m52": 157538.5
+     }
+    ],
+    "ma4": 228875.0,
+    "ma13": 218400.0,
+    "ma26": 217207.7,
+    "ma52": 199598.1,
+    "aligned": true,
+    "since": "20261207",
+    "cycle_weeks": 0,
+    "prep_weeks": 34,
+    "dc_4_13": false,
+    "dc_4_26": false,
+    "vol_dc_13_26": true,
+    "off_peak_pct": 0.0,
+    "off_high_pct": -31.4,
+    "val13_eok": 2471.4,
+    "pre": null,
+    "surge9_pct": 36.5
+   },
+   "delta": {
+    "prev_yoy": 5.0,
+    "cur_yoy": 3.7,
+    "delta_pp": -1.3,
+    "verdict": "경계",
+    "accel": false,
+    "desc": "2026 3Q누적 YoY +3.7% vs 2025 연간 +5.0% → 델타 -1.3%p [경계]"
+   },
+   "watch_note": "실적 미가속(2026 3Q누적 YoY +3.7% vs 2025 연간 +5.0% → 델타 -1.3%p [경계])",
+   "judged_date": "20261207",
+   "presignal": null
+  },
+  "053300": {
+   "name": "한국정보인증",
+   "status": "관찰",
+   "metrics": {
+    "date": "20261207",
+    "close": 10940,
+    "series": null,
+    "ma4": 7590.0,
+    "ma13": 5905.4,
+    "ma26": 5239.8,
+    "ma52": 5696.1,
+    "aligned": false,
+    "since": "20260316",
+    "cycle_weeks": null,
+    "prep_weeks": null,
+    "dc_4_13": false,
+    "dc_4_26": false,
+    "vol_dc_13_26": false,
+    "off_peak_pct": 0.0,
+    "off_high_pct": 0.0,
+    "val13_eok": 393.3,
+    "pre": {
+     "pair": "26-52",
+     "gap_pct": -8.01,
+     "speed_pp": 2.23,
+     "eta_weeks": 3.6,
+     "above_ma4": true,
+     "prep_next": 20,
+     "surge9_pct": 106.0
+    },
+    "surge9_pct": null
+   },
+   "delta": {
+    "prev_yoy": 43.5,
+    "cur_yoy": 10.9,
+    "delta_pp": -32.6,
+    "verdict": "위험",
+    "accel": false,
+    "desc": "2026 3Q누적 YoY +10.9% vs 2025 연간 +43.5% → 델타 -32.6%p [위험]"
+   },
+   "watch_note": null,
+   "presignal": null
+  },
+  "158430": {
+   "name": "아톤",
+   "status": "관찰",
+   "metrics": {
+    "date": "20261207",
+    "close": 9170,
+    "series": null,
+    "ma4": 6371.2,
+    "ma13": 5646.2,
+    "ma26": 4998.8,
+    "ma52": 5947.9,
+    "aligned": false,
+    "since": "20250811",
+    "cycle_weeks": null,
+    "prep_weeks": null,
+    "dc_4_13": false,
+    "dc_4_26": false,
+    "vol_dc_13_26": false,
+    "off_peak_pct": -24.5,
+    "off_high_pct": -19.3,
+    "val13_eok": 961.9,
+    "pre": {
+     "pair": "26-52",
+     "gap_pct": -15.96,
+     "speed_pp": 1.89,
+     "eta_weeks": 8.43,
+     "above_ma4": true,
+     "prep_next": 20,
+     "surge9_pct": 40.0
+    },
+    "surge9_pct": null
+   },
+   "delta": {
+    "prev_yoy": -28.3,
+    "cur_yoy": -78.0,
+    "delta_pp": -49.7,
+    "verdict": "위험",
+    "accel": false,
+    "desc": "2026 3Q누적 YoY -78.0% vs 2025 연간 -28.3% → 델타 -49.7%p [위험]"
+   },
+   "watch_note": null,
+   "presignal": null
+  },
+  "054920": {
+   "name": "한컴위드",
+   "status": "관찰",
+   "metrics": {
+    "date": "20261207",
+    "close": 7630,
+    "series": null,
+    "ma4": 5116.2,
+    "ma13": 4521.5,
+    "ma26": 4026.7,
+    "ma52": 4623.0,
+    "aligned": false,
+    "since": "20260601",
+    "cycle_weeks": null,
+    "prep_weeks": null,
+    "dc_4_13": false,
+    "dc_4_26": false,
+    "vol_dc_13_26": false,
+    "off_peak_pct": -0.4,
+    "off_high_pct": -15.0,
+    "val13_eok": 652.4,
+    "pre": {
+     "pair": "26-52",
+     "gap_pct": -12.9,
+     "speed_pp": 1.56,
+     "eta_weeks": 8.27,
+     "above_ma4": true,
+     "prep_next": 21,
+     "surge9_pct": 56.5
+    },
+    "surge9_pct": null
+   },
+   "delta": {
+    "prev_yoy": 376.1,
+    "cur_yoy": 493.3,
+    "delta_pp": 117.2,
+    "verdict": "강한 가속",
+    "accel": true,
+    "desc": "2026 3Q누적 YoY +493.3% vs 2025 연간 +376.1% → 델타 +117.2%p [강한 가속]"
+   },
+   "watch_note": null,
+   "presignal": null
   }
  },
  "events": [
@@ -7960,14 +8950,46 @@
    "name": "아이씨티케이",
    "when": "2026-12-07",
    "reason": "기준 정비 — 진입 관문 미충족으로 주도주에서 후보로 재분류(탈락 아님) · 미충족: 실적 델타 산출 불가(DART 자료 없음·우선주 등)"
+  },
+  {
+   "date": "20261207",
+   "type": "후보",
+   "code": "018260",
+   "name": "삼성에스디에스",
+   "when": "2026-12-07",
+   "reason": "주봉 4>13>26>52주선 정배열 — 주도주 후보 등록 (정배열 형성 2026-12-07) · 미충족: 실적 미가속(2026 3Q누적 YoY +3.7% vs 2025 연간 +5.0% → 델타 -1.3%p [경계])"
+  },
+  {
+   "date": "20261207",
+   "type": "진입",
+   "code": "064400",
+   "name": "LG씨엔에스",
+   "when": "2026-12-07",
+   "reason": "주봉 4>13>26>52주선 정배열 형성(2026-12-07) — 4주 79,300 > 13주 73,800 > 26주 73,211 > 52주 72,965 · 준비기간 36주 · 실적 2026 3Q누적 YoY +15.0% vs 2025 연간 +7.6% → 델타 +7.4%p [추세 유지]"
+  },
+  {
+   "date": "20261207",
+   "type": "후보",
+   "code": "090430",
+   "name": "아모레퍼시픽",
+   "when": "2026-12-07",
+   "reason": "주봉 4>13>26>52주선 정배열 — 주도주 후보 등록 (정배열 형성 2026-12-07) · 미충족: 실적 미가속(2026 3Q누적 YoY +25.4% vs 2025 연간 +52.3% → 델타 -26.9%p [경계])"
+  },
+  {
+   "date": "20261207",
+   "type": "경고",
+   "code": "064400",
+   "name": "LG씨엔에스",
+   "when": "2026-12-07",
+   "reason": "거래량 13-26주 데드크로스 — 에너지 소진 선행 경고"
   }
  ],
  "market": {
-  "date": "20261204",
-  "kospi_close": 5241.55,
-  "kospi_ma50": 5706.46,
-  "disparity_50d": 91.9
+  "date": "20261207",
+  "kospi_close": 5223.94,
+  "kospi_ma50": 5670.58,
+  "disparity_50d": 92.1
  },
- "last_collect": "20261204",
+ "last_collect": "20261207",
  "engine": "v2-weekly-4-13-26-52"
 }
