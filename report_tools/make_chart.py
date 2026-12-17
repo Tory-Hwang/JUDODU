@@ -85,7 +85,8 @@ def draw(out, cols, width, panel_h, fs):
         ax.legend(loc='upper left', fontsize=fs['legend'], ncol=5 if cols == 1 else 2, frameon=True)
     for ax in axes[n:]:
         ax.axis('off')
-    fig.suptitle(f'주도주·후보 주봉 이동평균 (최근 40주) — 수집 {COLLECT}',
+    head = '주도주·후보' if cands else '주도주'
+    fig.suptitle(f'{head} 주봉 이동평균 (최근 40주) — 수집 {COLLECT}',
                  fontsize=fs['sup'], fontweight='bold', y=0.998)
     fig.tight_layout(rect=[0, 0, 1, 0.99])
     fig.savefig(out, dpi=fs['dpi'], facecolor='white')
