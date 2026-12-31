@@ -1,6 +1,8 @@
 {
  "date": "2026-12-31",
- "result": "failed",
- "at": "2026-12-31 08:20:03",
- "error": "[Errno 101] Network is unreachable"
+ "result": "uploaded",
+ "at": "2026-12-31 11:49:48",
+ "bytes": 983117,
+ "generated_kst": "2026-12-31T07:58:47+09:00",
+ "url": "http://cuelab.kr/report/daily_report.html"
 }
